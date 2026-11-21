@@ -1,0 +1,2464 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://search.r-project.org/CRAN/refmans/designmatch/html/lalonde.html
+Subject: =?utf-8?Q?R=EF=BC=9A=E6=8B=89=E9=9A=86=E5=BE=B7=E6=95=B0=E6=8D=AE=E9=9B?=
+ =?utf-8?Q?=86=20---=20R:=20Lalonde=20data=20set?=
+Date: Sat, 10 Jan 2026 10:09:43 +0800
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--05GFEk401LuvpJupVn9TqPANaqRvuJCmGyqZG4InH7----"
+
+
+------MultipartBoundary--05GFEk401LuvpJupVn9TqPANaqRvuJCmGyqZG4InH7----
+Content-Type: text/html
+Content-ID: <frame-0750028AA755A0E8EFEE1133D7469AA2@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://search.r-project.org/CRAN/refmans/designmatch/html/lalonde.html
+
+<!DOCTYPE html><html imt-state=3D"dual" imt-trans-position=3D"after"><head>=
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8"><l=
+ink rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-948c834a-9418-4902=
+-a313-cba5dcd3eebb@mhtml.blink" /><link rel=3D"stylesheet" type=3D"text/css=
+" href=3D"cid:css-f6aa6a8a-1270-4529-aed3-96ca2249bdd6@mhtml.blink" /><link=
+ rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-12d2d424-d1ce-4a11-89=
+0e-d1b70cef8e6e@mhtml.blink" /><link rel=3D"stylesheet" type=3D"text/css" h=
+ref=3D"cid:css-da201f8b-3c8e-487b-971e-5dac725222db@mhtml.blink" /><link re=
+l=3D"stylesheet" type=3D"text/css" href=3D"cid:css-8d92158f-912e-4a2f-97f6-=
+1d701368a89b@mhtml.blink" /><link rel=3D"stylesheet" type=3D"text/css" href=
+=3D"cid:css-47938c0b-5af8-49b9-a4b7-9b9fa7b6d63f@mhtml.blink" /><link rel=
+=3D"stylesheet" type=3D"text/css" href=3D"cid:css-9574ef54-4f7f-4849-ac68-1=
+23ed431a0cc@mhtml.blink" /><title>R=EF=BC=9A=E6=8B=89=E9=9A=86=E5=BE=B7=E6=
+=95=B0=E6=8D=AE=E9=9B=86 --- R: Lalonde data set</title>
+
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1.=
+0, user-scalable=3Dyes">
+<link rel=3D"stylesheet" href=3D"https://cdn.jsdelivr.net/npm/katex@0.15.3/=
+dist/katex.min.css">
+
+
+<link rel=3D"stylesheet" type=3D"text/css" href=3D"https://search.r-project=
+.org/CRAN/refmans/designmatch/html/R.css">
+</head><body style=3D""><div class=3D"container"><main>
+
+<table style=3D"width: 100%;"><tbody><tr><td data-imt_insert_failed=3D"1">l=
+alonde {designmatch}</td><td style=3D"text-align: right;">R Documentation<f=
+ont class=3D"notranslate immersive-translate-target-wrapper" lang=3D"zh-CN"=
+><font class=3D"notranslate" data-immersive-translate-translation-element-m=
+ark=3D"1">&nbsp;&nbsp;</font><font class=3D"notranslate immersive-translate=
+-target-translation-theme-thinDashed immersive-translate-target-translation=
+-inline-wrapper-theme-thinDashed immersive-translate-target-translation-inl=
+ine-wrapper" data-immersive-translate-translation-element-mark=3D"1"><font =
+class=3D"notranslate immersive-translate-target-inner immersive-translate-t=
+arget-translation-theme-thinDashed-inner" data-immersive-translate-translat=
+ion-element-mark=3D"1">R =E6=96=87=E6=A1=A3</font></font></font></td></tr><=
+/tbody></table>
+
+<h2>Lalonde data set<font class=3D"notranslate immersive-translate-target-w=
+rapper" lang=3D"zh-CN"><font class=3D"notranslate" data-immersive-translate=
+-translation-element-mark=3D"1">&nbsp;&nbsp;</font><font class=3D"notransla=
+te immersive-translate-target-translation-theme-thinDashed immersive-transl=
+ate-target-translation-inline-wrapper-theme-thinDashed immersive-translate-=
+target-translation-inline-wrapper" data-immersive-translate-translation-ele=
+ment-mark=3D"1"><font class=3D"notranslate immersive-translate-target-inner=
+ immersive-translate-target-translation-theme-thinDashed-inner" data-immers=
+ive-translate-translation-element-mark=3D"1">=E6=8B=89=E9=9A=86=E5=BE=B7=E6=
+=95=B0=E6=8D=AE=E9=9B=86</font></font></font></h2>
+
+<h3>Description<font class=3D"notranslate immersive-translate-target-wrappe=
+r" lang=3D"zh-CN"><font class=3D"notranslate" data-immersive-translate-tran=
+slation-element-mark=3D"1">&nbsp;&nbsp;</font><font class=3D"notranslate im=
+mersive-translate-target-translation-theme-thinDashed immersive-translate-t=
+arget-translation-inline-wrapper-theme-thinDashed immersive-translate-targe=
+t-translation-inline-wrapper" data-immersive-translate-translation-element-=
+mark=3D"1"><font class=3D"notranslate immersive-translate-target-inner imme=
+rsive-translate-target-translation-theme-thinDashed-inner" data-immersive-t=
+ranslate-translation-element-mark=3D"1">=E6=8F=8F=E8=BF=B0</font></font></f=
+ont></h3>
+
+<p>This is one of the data sets from the National Supported Work Demonstrat=
+ion used by Dehejia and Wahba (1999) to evaluate propensity score matching =
+methods.  This and other related data sets are available at <a href=3D"http=
+s://users.nber.org/~rdehejia/nswdata2.html">https://users.nber.org/~rdeheji=
+a/nswdata2.html</a>.
+<font class=3D"notranslate immersive-translate-target-wrapper" lang=3D"zh-C=
+N"><br><font class=3D"notranslate immersive-translate-target-translation-th=
+eme-thinDashed immersive-translate-target-translation-block-wrapper-theme-t=
+hinDashed immersive-translate-target-translation-block-wrapper" data-immers=
+ive-translate-translation-element-mark=3D"1"><font class=3D"notranslate imm=
+ersive-translate-target-inner immersive-translate-target-translation-theme-=
+thinDashed-inner" data-immersive-translate-translation-element-mark=3D"1">=
+=E8=BF=99=E6=98=AF Dehejia =E5=92=8C Wahba (1999) =E7=94=A8=E4=BA=8E=E8=AF=
+=84=E4=BC=B0=E5=80=BE=E5=90=91=E5=BE=97=E5=88=86=E5=8C=B9=E9=85=8D=E6=96=B9=
+=E6=B3=95=E7=9A=84=E5=9B=BD=E5=AE=B6=E6=94=AF=E6=8C=81=E6=80=A7=E5=B7=A5=E4=
+=BD=9C=E7=A4=BA=E8=8C=83=E9=A1=B9=E7=9B=AE (National Supported Work Demonst=
+ration) =E7=9A=84=E6=95=B0=E6=8D=AE=E9=9B=86=E4=B9=8B=E4=B8=80=E3=80=82=E8=
+=AF=A5=E6=95=B0=E6=8D=AE=E9=9B=86=E5=92=8C=E5=85=B6=E4=BB=96=E7=9B=B8=E5=85=
+=B3=E6=95=B0=E6=8D=AE=E9=9B=86=E5=8F=AF=E5=9C=A8 <a href=3D"https://users.n=
+ber.org/~rdehejia/nswdata2.html">https://users.nber.org/~rdehejia/nswdata2.=
+html</a> =E8=8E=B7=E5=8F=96=E3=80=82</font></font></font></p>
+
+
+<h3>Usage<font class=3D"notranslate immersive-translate-target-wrapper" lan=
+g=3D"zh-CN"><font class=3D"notranslate" data-immersive-translate-translatio=
+n-element-mark=3D"1">&nbsp;&nbsp;</font><font class=3D"notranslate immersiv=
+e-translate-target-translation-theme-thinDashed immersive-translate-target-=
+translation-inline-wrapper-theme-thinDashed immersive-translate-target-tran=
+slation-inline-wrapper" data-immersive-translate-translation-element-mark=
+=3D"1"><font class=3D"notranslate immersive-translate-target-inner immersiv=
+e-translate-target-translation-theme-thinDashed-inner" data-immersive-trans=
+late-translation-element-mark=3D"1">=E7=94=A8=E6=B3=95</font></font></font>=
+</h3>
+
+<pre><code class=3D"language-R">data(lalonde)</code></pre>
+
+
+<h3>Format<font class=3D"notranslate immersive-translate-target-wrapper" la=
+ng=3D"zh-CN"><font class=3D"notranslate" data-immersive-translate-translati=
+on-element-mark=3D"1">&nbsp;&nbsp;</font><font class=3D"notranslate immersi=
+ve-translate-target-translation-theme-thinDashed immersive-translate-target=
+-translation-inline-wrapper-theme-thinDashed immersive-translate-target-tra=
+nslation-inline-wrapper" data-immersive-translate-translation-element-mark=
+=3D"1"><font class=3D"notranslate immersive-translate-target-inner immersiv=
+e-translate-target-translation-theme-thinDashed-inner" data-immersive-trans=
+late-translation-element-mark=3D"1">=E6=A0=BC=E5=BC=8F</font></font></font>=
+</h3>
+
+<p>A data frame with 445 observations, corresponding to 185 treated and 260=
+ control subjects, and 10 variables. =20
+The treatment assignment indicator is the first variable of the data frame:=
+ <code>treatment</code> (1 =3D treated; 0 =3D control).
+The next 7 columns are the covariates:
+<font class=3D"notranslate immersive-translate-target-wrapper" lang=3D"zh-C=
+N"><br><font class=3D"notranslate immersive-translate-target-translation-th=
+eme-thinDashed immersive-translate-target-translation-block-wrapper-theme-t=
+hinDashed immersive-translate-target-translation-block-wrapper" data-immers=
+ive-translate-translation-element-mark=3D"1"><font class=3D"notranslate imm=
+ersive-translate-target-inner immersive-translate-target-translation-theme-=
+thinDashed-inner" data-immersive-translate-translation-element-mark=3D"1">=
+=E4=B8=80=E4=B8=AA=E5=8C=85=E5=90=AB 445 =E4=B8=AA=E8=A7=82=E6=B5=8B=E5=80=
+=BC=E7=9A=84=E6=95=B0=E6=8D=AE=E6=A1=86=EF=BC=8C=E5=AF=B9=E5=BA=94=E4=BA=8E=
+ 185 =E4=B8=AA=E6=B2=BB=E7=96=97=E7=BB=84=E5=8F=97=E8=AF=95=E8=80=85=E5=92=
+=8C 260 =E4=B8=AA=E5=AF=B9=E7=85=A7=E7=BB=84=E5=8F=97=E8=AF=95=E8=80=85=EF=
+=BC=8C=E4=BB=A5=E5=8F=8A 10 =E4=B8=AA=E5=8F=98=E9=87=8F=E3=80=82=E6=B2=BB=
+=E7=96=97=E5=88=86=E9=85=8D=E6=8C=87=E7=A4=BA=E7=AC=A6=E6=98=AF=E6=95=B0=E6=
+=8D=AE=E6=A1=86=E4=B8=AD=E7=9A=84=E7=AC=AC=E4=B8=80=E4=B8=AA=E5=8F=98=E9=87=
+=8F=EF=BC=9A <code>treatment</code> =EF=BC=881 =3D =E6=B2=BB=E7=96=97=E7=BB=
+=84=EF=BC=9B0 =3D =E5=AF=B9=E7=85=A7=E7=BB=84=EF=BC=89=E3=80=82=E6=8E=A5=E4=
+=B8=8B=E6=9D=A5=E7=9A=84 7 =E5=88=97=E6=98=AF=E5=8D=8F=E5=8F=98=E9=87=8F=EF=
+=BC=9A</font></font></font></p>
+
+<ul>
+<li> <p><code>age</code>, measured in years;
+<font class=3D"notranslate immersive-translate-target-wrapper" lang=3D"zh-C=
+N"><br><font class=3D"notranslate immersive-translate-target-translation-th=
+eme-thinDashed immersive-translate-target-translation-block-wrapper-theme-t=
+hinDashed immersive-translate-target-translation-block-wrapper" data-immers=
+ive-translate-translation-element-mark=3D"1"><font class=3D"notranslate imm=
+ersive-translate-target-inner immersive-translate-target-translation-theme-=
+thinDashed-inner" data-immersive-translate-translation-element-mark=3D"1"><=
+code>age</code> =EF=BC=8C=E4=BB=A5=E5=B9=B4=E4=B8=BA=E5=8D=95=E4=BD=8D=EF=
+=BC=9B</font></font></font></p>
+</li>
+<li> <p><code>education</code>, measured in years;
+<font class=3D"notranslate immersive-translate-target-wrapper" lang=3D"zh-C=
+N"><br><font class=3D"notranslate immersive-translate-target-translation-th=
+eme-thinDashed immersive-translate-target-translation-block-wrapper-theme-t=
+hinDashed immersive-translate-target-translation-block-wrapper" data-immers=
+ive-translate-translation-element-mark=3D"1"><font class=3D"notranslate imm=
+ersive-translate-target-inner immersive-translate-target-translation-theme-=
+thinDashed-inner" data-immersive-translate-translation-element-mark=3D"1"><=
+code>education</code> =E5=B9=B4=E9=99=90=EF=BC=9B</font></font></font></p>
+</li>
+<li> <p><code>black</code>, indicating race (1 if black, 0 otherwise);
+<font class=3D"notranslate immersive-translate-target-wrapper" lang=3D"zh-C=
+N"><br><font class=3D"notranslate immersive-translate-target-translation-th=
+eme-thinDashed immersive-translate-target-translation-block-wrapper-theme-t=
+hinDashed immersive-translate-target-translation-block-wrapper" data-immers=
+ive-translate-translation-element-mark=3D"1"><font class=3D"notranslate imm=
+ersive-translate-target-inner immersive-translate-target-translation-theme-=
+thinDashed-inner" data-immersive-translate-translation-element-mark=3D"1"><=
+code>black</code> =EF=BC=8C=E8=A1=A8=E7=A4=BA=E7=A7=8D=E6=97=8F=EF=BC=881 =
+=E8=A1=A8=E7=A4=BA=E9=BB=91=E8=89=B2=EF=BC=8C0 =E8=A1=A8=E7=A4=BA=E5=85=B6=
+=E4=BB=96=E7=A7=8D=E6=97=8F=EF=BC=89=EF=BC=9B</font></font></font></p>
+</li>
+<li> <p><code>hispanic</code>, indicating race (1 if Hispanic, 0 otherwise)=
+;
+<font class=3D"notranslate immersive-translate-target-wrapper" lang=3D"zh-C=
+N"><br><font class=3D"notranslate immersive-translate-target-translation-th=
+eme-thinDashed immersive-translate-target-translation-block-wrapper-theme-t=
+hinDashed immersive-translate-target-translation-block-wrapper" data-immers=
+ive-translate-translation-element-mark=3D"1"><font class=3D"notranslate imm=
+ersive-translate-target-inner immersive-translate-target-translation-theme-=
+thinDashed-inner" data-immersive-translate-translation-element-mark=3D"1"><=
+code>hispanic</code> =EF=BC=8C=E8=A1=A8=E7=A4=BA=E7=A7=8D=E6=97=8F=EF=BC=88=
+1 =E8=A1=A8=E7=A4=BA=E8=A5=BF=E7=8F=AD=E7=89=99=E8=A3=94=EF=BC=8C0 =E8=A1=
+=A8=E7=A4=BA=E5=85=B6=E4=BB=96=E7=A7=8D=E6=97=8F=EF=BC=89=EF=BC=9B</font></=
+font></font></p>
+</li>
+<li> <p><code>married</code>, indicating marital status (1 if married, 0 ot=
+herwise);
+<font class=3D"notranslate immersive-translate-target-wrapper" lang=3D"zh-C=
+N"><br><font class=3D"notranslate immersive-translate-target-translation-th=
+eme-thinDashed immersive-translate-target-translation-block-wrapper-theme-t=
+hinDashed immersive-translate-target-translation-block-wrapper" data-immers=
+ive-translate-translation-element-mark=3D"1"><font class=3D"notranslate imm=
+ersive-translate-target-inner immersive-translate-target-translation-theme-=
+thinDashed-inner" data-immersive-translate-translation-element-mark=3D"1"><=
+code>married</code> =EF=BC=8C=E8=A1=A8=E7=A4=BA=E5=A9=9A=E5=A7=BB=E7=8A=B6=
+=E5=86=B5=EF=BC=88=E5=B7=B2=E5=A9=9A=E4=B8=BA 1=EF=BC=8C=E5=90=A6=E5=88=99=
+=E4=B8=BA 0=EF=BC=89=EF=BC=9B</font></font></font></p>
+</li>
+<li> <p><code>nodegree</code>, indicating high school diploma (1 if no degr=
+ee, 0 otherwise);
+<font class=3D"notranslate immersive-translate-target-wrapper" lang=3D"zh-C=
+N"><br><font class=3D"notranslate immersive-translate-target-translation-th=
+eme-thinDashed immersive-translate-target-translation-block-wrapper-theme-t=
+hinDashed immersive-translate-target-translation-block-wrapper" data-immers=
+ive-translate-translation-element-mark=3D"1"><font class=3D"notranslate imm=
+ersive-translate-target-inner immersive-translate-target-translation-theme-=
+thinDashed-inner" data-immersive-translate-translation-element-mark=3D"1"><=
+code>nodegree</code> =EF=BC=8C=E8=A1=A8=E7=A4=BA=E9=AB=98=E4=B8=AD=E6=AF=95=
+=E4=B8=9A=E6=96=87=E5=87=AD=EF=BC=881 =E8=A1=A8=E7=A4=BA=E6=97=A0=E5=AD=A6=
+=E4=BD=8D=EF=BC=8C0 =E8=A1=A8=E7=A4=BA=E6=97=A0=E5=AD=A6=E4=BD=8D=EF=BC=89=
+=EF=BC=9B</font></font></font></p>
+</li>
+<li> <p><code>re74</code>, real earnings in 1974;
+<font class=3D"notranslate immersive-translate-target-wrapper" lang=3D"zh-C=
+N"><br><font class=3D"notranslate immersive-translate-target-translation-th=
+eme-thinDashed immersive-translate-target-translation-block-wrapper-theme-t=
+hinDashed immersive-translate-target-translation-block-wrapper" data-immers=
+ive-translate-translation-element-mark=3D"1"><font class=3D"notranslate imm=
+ersive-translate-target-inner immersive-translate-target-translation-theme-=
+thinDashed-inner" data-immersive-translate-translation-element-mark=3D"1"><=
+code>re74</code> =E5=B9=B4=E7=9A=84=E5=AE=9E=E9=99=85=E6=94=B6=E7=9B=8A=EF=
+=BC=9B</font></font></font></p>
+</li>
+<li> <p><code>re75</code>, real earnings in 1975.
+<font class=3D"notranslate immersive-translate-target-wrapper" lang=3D"zh-C=
+N"><br><font class=3D"notranslate immersive-translate-target-translation-th=
+eme-thinDashed immersive-translate-target-translation-block-wrapper-theme-t=
+hinDashed immersive-translate-target-translation-block-wrapper" data-immers=
+ive-translate-translation-element-mark=3D"1"><font class=3D"notranslate imm=
+ersive-translate-target-inner immersive-translate-target-translation-theme-=
+thinDashed-inner" data-immersive-translate-translation-element-mark=3D"1"><=
+code>re75</code> =E5=B9=B4=E7=9A=84=E5=AE=9E=E9=99=85=E6=94=B6=E7=9B=8A=E3=
+=80=82</font></font></font></p>
+</li></ul>
+=09
+<p>The last variable of the data frame is <code>re78</code>, the real the e=
+arnings in 1978.
+<font class=3D"notranslate immersive-translate-target-wrapper" lang=3D"zh-C=
+N"><br><font class=3D"notranslate immersive-translate-target-translation-th=
+eme-thinDashed immersive-translate-target-translation-block-wrapper-theme-t=
+hinDashed immersive-translate-target-translation-block-wrapper" data-immers=
+ive-translate-translation-element-mark=3D"1"><font class=3D"notranslate imm=
+ersive-translate-target-inner immersive-translate-target-translation-theme-=
+thinDashed-inner" data-immersive-translate-translation-element-mark=3D"1">=
+=E6=95=B0=E6=8D=AE=E6=A1=86=E4=B8=AD=E7=9A=84=E6=9C=80=E5=90=8E=E4=B8=80=E4=
+=B8=AA=E5=8F=98=E9=87=8F=E6=98=AF <code>re78</code> =EF=BC=8C=E5=8D=B3 1978=
+ =E5=B9=B4=E7=9A=84=E5=AE=9E=E9=99=85=E6=94=B6=E5=85=A5=E3=80=82</font></fo=
+nt></font></p>
+
+
+<h3>Source<font class=3D"notranslate immersive-translate-target-wrapper" la=
+ng=3D"zh-CN"><font class=3D"notranslate" data-immersive-translate-translati=
+on-element-mark=3D"1">&nbsp;&nbsp;</font><font class=3D"notranslate immersi=
+ve-translate-target-translation-theme-thinDashed immersive-translate-target=
+-translation-inline-wrapper-theme-thinDashed immersive-translate-target-tra=
+nslation-inline-wrapper" data-immersive-translate-translation-element-mark=
+=3D"1"><font class=3D"notranslate immersive-translate-target-inner immersiv=
+e-translate-target-translation-theme-thinDashed-inner" data-immersive-trans=
+late-translation-element-mark=3D"1">=E6=9D=A5=E6=BA=90</font></font></font>=
+</h3>
+
+<p><a href=3D"https://users.nber.org/~rdehejia/nswdata2.html">https://users=
+.nber.org/~rdehejia/nswdata2.html</a></p>
+
+
+<h3>References<font class=3D"notranslate immersive-translate-target-wrapper=
+" lang=3D"zh-CN"><font class=3D"notranslate" data-immersive-translate-trans=
+lation-element-mark=3D"1">&nbsp;&nbsp;</font><font class=3D"notranslate imm=
+ersive-translate-target-translation-theme-thinDashed immersive-translate-ta=
+rget-translation-inline-wrapper-theme-thinDashed immersive-translate-target=
+-translation-inline-wrapper" data-immersive-translate-translation-element-m=
+ark=3D"1"><font class=3D"notranslate immersive-translate-target-inner immer=
+sive-translate-target-translation-theme-thinDashed-inner" data-immersive-tr=
+anslate-translation-element-mark=3D"1">=E5=8F=82=E8=80=83</font></font></fo=
+nt></h3>
+
+<p>Dehejia, R., and Wahba, S. (1999), "Causal Effects in Nonexperimental St=
+udies: Reevaluating the Evaluation of Training Programs," <em>Journal of th=
+e American Statistical Association</em>, 94, 1053-1062.=20
+<font class=3D"notranslate immersive-translate-target-wrapper" lang=3D"zh-C=
+N"><br><font class=3D"notranslate immersive-translate-target-translation-th=
+eme-thinDashed immersive-translate-target-translation-block-wrapper-theme-t=
+hinDashed immersive-translate-target-translation-block-wrapper" data-immers=
+ive-translate-translation-element-mark=3D"1"><font class=3D"notranslate imm=
+ersive-translate-target-inner immersive-translate-target-translation-theme-=
+thinDashed-inner" data-immersive-translate-translation-element-mark=3D"1">D=
+ehejia, R. =E5=92=8C Wahba, S. (1999)=EF=BC=8C=E2=80=9C=E9=9D=9E=E5=AE=9E=
+=E9=AA=8C=E7=A0=94=E7=A9=B6=E4=B8=AD=E7=9A=84=E5=9B=A0=E6=9E=9C=E6=95=88=E5=
+=BA=94=EF=BC=9A=E9=87=8D=E6=96=B0=E8=AF=84=E4=BC=B0=E5=9F=B9=E8=AE=AD=E9=A1=
+=B9=E7=9B=AE=E7=9A=84=E8=AF=84=E4=BC=B0=E2=80=9D=EF=BC=8C <em>=E3=80=8A=E7=
+=BE=8E=E5=9B=BD=E7=BB=9F=E8=AE=A1=E5=8D=8F=E4=BC=9A=E6=9D=82=E5=BF=97=E3=80=
+=8B</em> =EF=BC=8C94=EF=BC=8C1053-1062=E3=80=82</font></font></font></p>
+<p>Lalonde, R. (1986), "Evaluating the Econometric Evaluations of Training =
+Programs," <em>American Economic Review</em>, 76, 604-620.
+<font class=3D"notranslate immersive-translate-target-wrapper" lang=3D"zh-C=
+N"><br><font class=3D"notranslate immersive-translate-target-translation-th=
+eme-thinDashed immersive-translate-target-translation-block-wrapper-theme-t=
+hinDashed immersive-translate-target-translation-block-wrapper" data-immers=
+ive-translate-translation-element-mark=3D"1"><font class=3D"notranslate imm=
+ersive-translate-target-inner immersive-translate-target-translation-theme-=
+thinDashed-inner" data-immersive-translate-translation-element-mark=3D"1">L=
+alonde, R. (1986)=EF=BC=8C=E2=80=9C=E8=AF=84=E4=BC=B0=E5=9F=B9=E8=AE=AD=E9=
+=A1=B9=E7=9B=AE=E7=9A=84=E8=AE=A1=E9=87=8F=E7=BB=8F=E6=B5=8E=E5=AD=A6=E8=AF=
+=84=E4=BB=B7=E2=80=9D=EF=BC=8C <em>=E3=80=8A=E7=BE=8E=E5=9B=BD=E7=BB=8F=E6=
+=B5=8E=E8=AF=84=E8=AE=BA=E3=80=8B</em> =EF=BC=8C76=EF=BC=8C604-620=E3=80=82=
+</font></font></font></p>
+
+<hr><div style=3D"text-align: center;">[Package <em>designmatch</em> versio=
+n 0.5.4 <a href=3D"https://search.r-project.org/CRAN/refmans/designmatch/ht=
+ml/00Index.html">Index</a>]<font class=3D"notranslate immersive-translate-t=
+arget-wrapper" lang=3D"zh-CN"><br><font class=3D"notranslate immersive-tran=
+slate-target-translation-theme-thinDashed immersive-translate-target-transl=
+ation-block-wrapper-theme-thinDashed immersive-translate-target-translation=
+-block-wrapper" data-immersive-translate-translation-element-mark=3D"1"><fo=
+nt class=3D"notranslate immersive-translate-target-inner immersive-translat=
+e-target-translation-theme-thinDashed-inner" data-immersive-translate-trans=
+lation-element-mark=3D"1">[=E8=BD=AF=E4=BB=B6=E5=8C=85<em>=E8=AE=BE=E8=AE=
+=A1=E5=8C=B9=E9=85=8D</em>=E7=89=88=E6=9C=AC 0.5.4<a href=3D"https://search=
+.r-project.org/CRAN/refmans/designmatch/html/00Index.html"> =E7=B4=A2=E5=BC=
+=95 </a>]</font></font></font></div></main>
+
+</div>
+
+<div class=3D"panel-modal"><div class=3D"panel-modal-overlay"></div><div cl=
+ass=3D"panel-modal-wrapper"><div class=3D"panel-modal-sidebar"><div class=
+=3D"panel-modal-sidebar-header"><button class=3D"panel-modal-close">
+            <svg width=3D"20" height=3D"20" viewBox=3D"0 0 24 24" fill=3D"n=
+one" stroke=3D"currentColor" stroke-width=3D"2">
+                <line x1=3D"18" y1=3D"6" x2=3D"6" y2=3D"18"></line>
+                <line x1=3D"6" y1=3D"6" x2=3D"18" y2=3D"18"></line>
+            </svg>
+        </button><span class=3D"panel-modal-sidebar-title">AI Timeline</spa=
+n></div><div class=3D"panel-modal-tabs"></div><div class=3D"panel-modal-foo=
+ter">
+            <div class=3D"panel-modal-footer-item"><svg width=3D"14" height=
+=3D"14" viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" stroke-=
+width=3D"2"><path d=3D"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>=
+</svg><span>=E6=89=80=E6=9C=89=E6=95=B0=E6=8D=AE=E5=AD=98=E5=82=A8=E5=9C=A8=
+=E6=82=A8=E7=9A=84=E6=B5=8F=E8=A7=88=E5=99=A8=E6=9C=AC=E5=9C=B0</span></div=
+>
+            <div class=3D"panel-modal-footer-item"><svg width=3D"14" height=
+=3D"14" viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" stroke-=
+width=3D"2"><path d=3D"M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5=
+.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-=
+7.78z"></path></svg><span>=E6=AC=A2=E8=BF=8E</span><a href=3D"https://micro=
+softedge.microsoft.com/addons/detail/ai-timeline%EF%BC%9Agemini%E3%80%81cha=
+tgp/ekednjjojnhlajfobalaaihkibbdcbab" target=3D"_blank" class=3D"panel-moda=
+l-footer-link">=E5=88=86=E4=BA=AB=E6=9C=8B=E5=8F=8B</a><span> &amp;</span><=
+span class=3D"panel-modal-footer-link panel-modal-feedback-trigger">=E5=8F=
+=8D=E9=A6=88</span><span> =E2=9D=A4=EF=B8=8F</span></div>
+            <div class=3D"panel-modal-footer-item"><svg width=3D"14" height=
+=3D"14" viewBox=3D"0 0 24 24" fill=3D"none" stroke=3D"currentColor" stroke-=
+width=3D"2"><path d=3D"M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.9=
+4-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19=
+.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.0=
+7 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 =
+0 0 9 18.13V22"></path></svg><span>=E5=B7=B2=E5=BC=80=E6=BA=90</span><a hre=
+f=3D"https://github.com/houyanchao/AITimeline" target=3D"_blank" class=3D"p=
+anel-modal-footer-link">Star on GitHub =E2=AD=90</a></div>
+        </div></div><div class=3D"panel-modal-main"><div class=3D"panel-mod=
+al-header"><h2 class=3D"panel-modal-title">Panel</h2></div><div class=3D"pa=
+nel-modal-content"></div></div></div></div><div class=3D"timeline-tooltip-b=
+ase formula-tooltip" data-placement=3D"top" style=3D"background-color: rgb(=
+13, 13, 13); color: rgb(255, 255, 255); border-color: rgb(13, 13, 13); --ti=
+meline-tooltip-bg: #0d0d0d; --timeline-tooltip-text: #ffffff; --timeline-to=
+oltip-border: #0d0d0d;">=E5=A4=8D=E5=88=B6 LaTeX =E5=85=AC=E5=BC=8F<font cl=
+ass=3D"notranslate immersive-translate-target-wrapper" lang=3D"zh-CN"><font=
+ class=3D"notranslate" data-immersive-translate-translation-element-mark=3D=
+"1">&nbsp;&nbsp;</font><font class=3D"notranslate immersive-translate-targe=
+t-translation-theme-thinDashed immersive-translate-target-translation-inlin=
+e-wrapper-theme-thinDashed immersive-translate-target-translation-inline-wr=
+apper" data-immersive-translate-translation-element-mark=3D"1"><font class=
+=3D"notranslate immersive-translate-target-inner immersive-translate-target=
+-translation-theme-thinDashed-inner" data-immersive-translate-translation-e=
+lement-mark=3D"1">=E5=A4=8D=E7=B3=BB=E7=BB=9F LaTeX =E5=AE=98=E6=96=B9</fon=
+t></font></font></div><div class=3D"timeline-copy-feedback">=E2=9C=93 =E5=
+=B7=B2=E5=A4=8D=E5=88=B6</div></body><div id=3D"immersive-translate-popup" =
+style=3D"all: initial"><template shadowmode=3D"open"><div id=3D"mount" styl=
+e=3D"display: block;"><div class=3D"imt-fb-container right notranslate " da=
+ta-theme=3D"light" style=3D"z-index: 2147483637; pointer-events: none; righ=
+t: 8px; top: 406px; display: flex;"><div class=3D"btn-animate" style=3D"tra=
+nsform: translateX(60px); opacity: 1; padding-left: 10px;"><div class=3D" b=
+tn-animate" style=3D"position: relative; pointer-events: all; display: inli=
+ne-block;"><div><div class=3D"imt-fb-btn imt-fb-more-button imt-fb-side"><s=
+vg class=3D"imt-fb-icon" width=3D"22" height=3D"22" viewBox=3D"0 0 22 22" f=
+ill=3D"none" xmlns=3D"http://www.w3.org/2000/svg"><path d=3D"M8.60547 12.92=
+28C8.84029 12.9228 9.03755 13.0022 9.19629 13.161C9.3551 13.3198 9.43457 13=
+.5171 9.43457 13.7519V18.5107C9.43457 18.7453 9.35513 18.9426 9.19629 19.10=
+15C9.03755 19.2602 8.84029 19.3398 8.60547 19.3398H3.8457C3.61127 19.3397 3=
+.41464 19.26 3.25586 19.1015C3.09712 18.9426 3.01758 18.7453 3.01758 18.510=
+7V13.7519C3.01758 13.517 3.09712 13.3198 3.25586 13.161C3.41465 13.0023 3.6=
+1125 12.9229 3.8457 12.9228H8.60547ZM17.208 12.9228C17.4427 12.9228 17.6399=
+ 13.0022 17.7988 13.161C17.9575 13.3198 18.0371 13.5171 18.0371 13.7519V18.=
+5107C18.0371 18.7453 17.9576 18.9426 17.7988 19.1015C17.6399 19.2602 17.442=
+7 19.3398 17.208 19.3398H12.4492C12.2144 19.3398 12.0171 19.2602 11.8584 19=
+.1015C11.6995 18.9426 11.6201 18.7453 11.6201 18.5107V13.7519C11.6201 13.51=
+7 11.6995 13.3198 11.8584 13.161C12.0171 13.0022 12.2144 12.9228 12.4492 12=
+.9228H17.208ZM4.39258 17.9648H8.05957V14.2978H4.39258V17.9648ZM12.9951 17.9=
+648H16.6621V14.2978H12.9951V17.9648ZM14.7598 2.92179C14.8641 2.57295 15.357=
+6 2.57295 15.4619 2.92179L15.9561 4.57511C16.1376 5.18219 16.5965 5.66815 1=
+7.1924 5.8837L18.7412 6.44327C19.0635 6.56002 19.0633 7.01583 18.7412 7.132=
+73L17.1924 7.69327C16.5966 7.90881 16.1376 8.39389 15.9561 9.00089L15.4619 =
+10.6552C15.3575 11.0038 14.8642 11.0037 14.7598 10.6552L14.2646 9.00089C14.=
+0831 8.39401 13.625 7.90881 13.0293 7.69327L11.4805 7.13273C11.158 7.01598 =
+11.1579 6.55996 11.4805 6.44327L13.0293 5.8837C13.6251 5.66814 14.0831 5.18=
+219 14.2646 4.57511L14.7598 2.92179ZM8.60547 4.32023C8.84029 4.32023 9.0375=
+5 4.39977 9.19629 4.55851C9.35496 4.71727 9.43448 4.91396 9.43457 5.14835V9=
+.90812C9.43457 10.1429 9.35518 10.3402 9.19629 10.4989C9.03755 10.6578 8.84=
+029 10.7372 8.60547 10.7372H3.8457C3.61131 10.7371 3.41463 10.6576 3.25586 =
+10.4989C3.09712 10.3402 3.01758 10.1429 3.01758 9.90812V5.14835C3.01767 4.9=
+1386 3.09721 4.71731 3.25586 4.55851C3.41466 4.39986 3.61121 4.32032 3.8457=
+ 4.32023H8.60547ZM4.39258 9.36222H8.05957V5.69523H4.39258V9.36222Z" fill=3D=
+"currentColor"></path></svg><svg width=3D"14" height=3D"14" viewBox=3D"0 0 =
+14 14" fill=3D"none" xmlns=3D"http://www.w3.org/2000/svg" style=3D"position=
+: absolute; right: 0px; top: 0px; display: none; transform: translate(30%, =
+-30%);"><g clip-path=3D"url(#clip0_34242_2370)"><path d=3D"M7 14C5.14348 14=
+ 3.36301 13.2625 2.05025 11.9497C0.737498 10.637 0 8.85652 0 7C0 5.14348 0.=
+737498 3.36301 2.05025 2.05025C3.36301 0.737498 5.14348 0 7 0C8.85652 0 10.=
+637 0.737498 11.9497 2.05025C13.2625 3.36301 14 5.14348 14 7C14 8.85652 13.=
+2625 10.637 11.9497 11.9497C10.637 13.2625 8.85652 14 7 14Z" fill=3D"#B1B1B=
+1" fill-opacity=3D"0.32"></path><mask id=3D"mask0_34242_2370" maskUnits=3D"=
+userSpaceOnUse" x=3D"1" y=3D"1" width=3D"12" height=3D"12" style=3D"mask-ty=
+pe: alpha;"><rect x=3D"1" y=3D"1" width=3D"12" height=3D"12" fill=3D"#D9D9D=
+9"></rect></mask><g mask=3D"url(#mask0_34242_2370)"><path d=3D"M8.90169 3.6=
+6124V6.89549L9.94631 7.94012C9.9939 7.9877 10.0317 8.04208 10.0597 8.10324C=
+10.0877 8.16441 10.1017 8.23328 10.1017 8.30987V8.61487C10.1017 8.76095 10.=
+0516 8.88433 9.95144 8.98499C9.85119 9.08566 9.72835 9.13599 9.58294 9.1359=
+9H7.51881V11.8871C7.51881 12.0325 7.46898 12.1553 7.36931 12.2555C7.26956 1=
+2.3557 7.14735 12.4059 7.00269 12.4059C6.85802 12.4059 6.73494 12.3557 6.63=
+344 12.2555C6.53202 12.1553 6.48131 12.0325 6.48131 11.8871V9.13599H4.41719=
+C4.27177 9.13599 4.14894 9.08566 4.04869 8.98499C3.94852 8.88433 3.89844 8.=
+76095 3.89844 8.61487V8.30987C3.89844 8.23328 3.91244 8.16441 3.94044 8.103=
+24C3.96844 8.04208 4.00623 7.9877 4.05381 7.94012L5.09844 6.89549V3.66124H4=
+.94844C4.82094 3.64733 4.71406 3.59299 4.62781 3.49824C4.54156 3.40358 4.49=
+844 3.28987 4.49844 3.15712C4.49844 3.01245 4.54852 2.88937 4.64869 2.78787=
+C4.74894 2.68645 4.87177 2.63574 5.01719 2.63574H8.98294C9.12835 2.63574 9.=
+25119 2.68558 9.35144 2.78524C9.4516 2.88491 9.50169 3.00712 9.50169 3.1518=
+7C9.50169 3.28462 9.45856 3.3992 9.37231 3.49562C9.28606 3.59212 9.17919 3.=
+64733 9.05169 3.66124H8.90169ZM5.36169 8.09849H8.63844L7.86419 7.32424V3.67=
+324H6.13594V7.32424L5.36169 8.09849Z" fill=3D"white"></path></g></g><defs><=
+clipPath id=3D"clip0_34242_2370"><rect width=3D"14" height=3D"14" fill=3D"w=
+hite"></rect></clipPath></defs></svg></div></div></div></div><div class=3D"=
+ " style=3D"position: relative; pointer-events: all; display: inline-block;=
+"><div><div style=3D"display: flex; align-items: center; flex-direction: ro=
+w;"><svg width=3D"14" height=3D"14" viewBox=3D"0 0 14 14" fill=3D"none" xml=
+ns=3D"http://www.w3.org/2000/svg" style=3D"display: block; opacity: 0;"><g =
+clip-path=3D"url(#clip0_2589_9951)"><path d=3D"M7 14C5.14348 14 3.36301 13.=
+2625 2.05025 11.9497C0.737498 10.637 0 8.85652 0 7C0 5.14348 0.737498 3.363=
+01 2.05025 2.05025C3.36301 0.737498 5.14348 0 7 0C8.85652 0 10.637 0.737498=
+ 11.9497 2.05025C13.2625 3.36301 14 5.14348 14 7C14 8.85652 13.2625 10.637 =
+11.9497 11.9497C10.637 13.2625 8.85652 14 7 14ZM4.183 5.064L6.118 7L4.183 8=
+.936C4.12409 8.99361 4.07719 9.06234 4.04502 9.1382C4.01285 9.21406 3.99605=
+ 9.29554 3.99559 9.37794C3.99513 9.46034 4.01101 9.54201 4.04234 9.61823C4.=
+07366 9.69444 4.11978 9.76369 4.17805 9.82195C4.23631 9.88022 4.30556 9.926=
+34 4.38177 9.95766C4.45799 9.98898 4.53966 10.0049 4.62206 10.0044C4.70446 =
+10.004 4.78594 9.98715 4.8618 9.95498C4.93766 9.92281 5.00639 9.87591 5.064=
+ 9.817L7 7.882L8.936 9.817C9.05327 9.93168 9.21104 9.99548 9.37506 9.99457C=
+9.53908 9.99365 9.69612 9.92809 9.8121 9.8121C9.92809 9.69612 9.99365 9.539=
+08 9.99457 9.37506C9.99548 9.21104 9.93168 9.05327 9.817 8.936L7.882 7L9.81=
+7 5.064C9.87591 5.00639 9.92281 4.93766 9.95498 4.8618C9.98715 4.78594 10.0=
+04 4.70446 10.0044 4.62206C10.0049 4.53966 9.98898 4.45799 9.95766 4.38177C=
+9.92634 4.30556 9.88022 4.23631 9.82195 4.17805C9.76369 4.11978 9.69444 4.0=
+7366 9.61823 4.04234C9.54201 4.01101 9.46034 3.99513 9.37794 3.99559C9.2955=
+4 3.99605 9.21406 4.01285 9.1382 4.04502C9.06234 4.07719 8.99361 4.12409 8.=
+936 4.183L7 6.118L5.064 4.183C4.94673 4.06832 4.78896 4.00452 4.62494 4.005=
+43C4.46092 4.00635 4.30388 4.07191 4.1879 4.1879C4.07191 4.30388 4.00635 4.=
+46092 4.00543 4.62494C4.00452 4.78896 4.06832 4.94673 4.183 5.064Z" fill=3D=
+"#B1B1B1" fill-opacity=3D"0.32"></path></g><defs><clipPath id=3D"clip0_2589=
+_9951"><rect width=3D"14" height=3D"14" fill=3D"white"></rect></clipPath></=
+defs></svg><div class=3D"imt-fb-btn  right btn-animate " dir=3D"ltr" style=
+=3D"opacity: 0.5; transform: translateX(15px);"><div><svg class=3D"imt-fb-l=
+ogo-img imt-fb-logo-img-big-bg" xmlns=3D"http://www.w3.org/2000/svg" viewBo=
+x=3D"0 0 24 24" width=3D"20" height=3D"20"><path fill=3D"none" d=3D"M0 0h24=
+v24H0z"></path><path d=3D"M5 15v2a2 2 0 0 0 1.85 1.995L7 19h3v2H7a4 4 0 0 1=
+-4-4v-2h2zm13-5l4.4 11h-2.155l-1.201-3h-4.09l-1.199 3h-2.154L16 10h2zm-1 2.=
+885L15.753 16h2.492L17 12.885zM8 2v2h4v7H8v3H6v-3H2V4h4V2h2zm9 1a4 4 0 0 1 =
+4 4v2h-2V7a2 2 0 0 0-2-2h-3V3h3zM6 6H4v3h2V6zm4 0H8v3h2V6z" fill=3D"rgba(25=
+5,255,255,1)"></path></svg><svg class=3D"imt-float-ball-translated" width=
+=3D"11" height=3D"11" viewBox=3D"0 0 11 11" fill=3D"none" xmlns=3D"http://w=
+ww.w3.org/2000/svg"><circle cx=3D"5.5" cy=3D"5.5" r=3D"5.5" fill=3D"#68CD52=
+"></circle><path d=3D"M1.40857 5.87858L2.24148 5.18962L4.15344 6.64214C4.15=
+344 6.64214 6.33547 4.15566 9.00658 2.48145L9.32541 2.87514C9.32541 2.87514=
+ 6.28665 5.55844 4.71735 9.07881L1.40857 5.87858Z" fill=3D"white"></path></=
+svg></div></div><svg width=3D"14" height=3D"14" viewBox=3D"0 0 14 14" fill=
+=3D"none" xmlns=3D"http://www.w3.org/2000/svg" style=3D"display: none; opac=
+ity: 0;"><g clip-path=3D"url(#clip0_2589_9951)"><path d=3D"M7 14C5.14348 14=
+ 3.36301 13.2625 2.05025 11.9497C0.737498 10.637 0 8.85652 0 7C0 5.14348 0.=
+737498 3.36301 2.05025 2.05025C3.36301 0.737498 5.14348 0 7 0C8.85652 0 10.=
+637 0.737498 11.9497 2.05025C13.2625 3.36301 14 5.14348 14 7C14 8.85652 13.=
+2625 10.637 11.9497 11.9497C10.637 13.2625 8.85652 14 7 14ZM4.183 5.064L6.1=
+18 7L4.183 8.936C4.12409 8.99361 4.07719 9.06234 4.04502 9.1382C4.01285 9.2=
+1406 3.99605 9.29554 3.99559 9.37794C3.99513 9.46034 4.01101 9.54201 4.0423=
+4 9.61823C4.07366 9.69444 4.11978 9.76369 4.17805 9.82195C4.23631 9.88022 4=
+.30556 9.92634 4.38177 9.95766C4.45799 9.98898 4.53966 10.0049 4.62206 10.0=
+044C4.70446 10.004 4.78594 9.98715 4.8618 9.95498C4.93766 9.92281 5.00639 9=
+.87591 5.064 9.817L7 7.882L8.936 9.817C9.05327 9.93168 9.21104 9.99548 9.37=
+506 9.99457C9.53908 9.99365 9.69612 9.92809 9.8121 9.8121C9.92809 9.69612 9=
+.99365 9.53908 9.99457 9.37506C9.99548 9.21104 9.93168 9.05327 9.817 8.936L=
+7.882 7L9.817 5.064C9.87591 5.00639 9.92281 4.93766 9.95498 4.8618C9.98715 =
+4.78594 10.004 4.70446 10.0044 4.62206C10.0049 4.53966 9.98898 4.45799 9.95=
+766 4.38177C9.92634 4.30556 9.88022 4.23631 9.82195 4.17805C9.76369 4.11978=
+ 9.69444 4.07366 9.61823 4.04234C9.54201 4.01101 9.46034 3.99513 9.37794 3.=
+99559C9.29554 3.99605 9.21406 4.01285 9.1382 4.04502C9.06234 4.07719 8.9936=
+1 4.12409 8.936 4.183L7 6.118L5.064 4.183C4.94673 4.06832 4.78896 4.00452 4=
+.62494 4.00543C4.46092 4.00635 4.30388 4.07191 4.1879 4.1879C4.07191 4.3038=
+8 4.00635 4.46092 4.00543 4.62494C4.00452 4.78896 4.06832 4.94673 4.183 5.0=
+64Z" fill=3D"#B1B1B1" fill-opacity=3D"0.32"></path></g><defs><clipPath id=
+=3D"clip0_2589_9951"><rect width=3D"14" height=3D"14" fill=3D"white"></rect=
+></clipPath></defs></svg></div></div></div><div style=3D"position: relative=
+; width: 100%; opacity: 0;"><div title=3D"=E5=85=B3=E9=97=AD=E6=82=AC=E6=B5=
+=AE=E7=90=83" class=3D"imt-fb-close-button" style=3D"transform: translateX(=
+100%);"><svg width=3D"14" height=3D"14" viewBox=3D"0 0 14 14" fill=3D"none"=
+ xmlns=3D"http://www.w3.org/2000/svg"><g clip-path=3D"url(#clip0_2589_9951)=
+"><path d=3D"M7 14C5.14348 14 3.36301 13.2625 2.05025 11.9497C0.737498 10.6=
+37 0 8.85652 0 7C0 5.14348 0.737498 3.36301 2.05025 2.05025C3.36301 0.73749=
+8 5.14348 0 7 0C8.85652 0 10.637 0.737498 11.9497 2.05025C13.2625 3.36301 1=
+4 5.14348 14 7C14 8.85652 13.2625 10.637 11.9497 11.9497C10.637 13.2625 8.8=
+5652 14 7 14ZM4.183 5.064L6.118 7L4.183 8.936C4.12409 8.99361 4.07719 9.062=
+34 4.04502 9.1382C4.01285 9.21406 3.99605 9.29554 3.99559 9.37794C3.99513 9=
+.46034 4.01101 9.54201 4.04234 9.61823C4.07366 9.69444 4.11978 9.76369 4.17=
+805 9.82195C4.23631 9.88022 4.30556 9.92634 4.38177 9.95766C4.45799 9.98898=
+ 4.53966 10.0049 4.62206 10.0044C4.70446 10.004 4.78594 9.98715 4.8618 9.95=
+498C4.93766 9.92281 5.00639 9.87591 5.064 9.817L7 7.882L8.936 9.817C9.05327=
+ 9.93168 9.21104 9.99548 9.37506 9.99457C9.53908 9.99365 9.69612 9.92809 9.=
+8121 9.8121C9.92809 9.69612 9.99365 9.53908 9.99457 9.37506C9.99548 9.21104=
+ 9.93168 9.05327 9.817 8.936L7.882 7L9.817 5.064C9.87591 5.00639 9.92281 4.=
+93766 9.95498 4.8618C9.98715 4.78594 10.004 4.70446 10.0044 4.62206C10.0049=
+ 4.53966 9.98898 4.45799 9.95766 4.38177C9.92634 4.30556 9.88022 4.23631 9.=
+82195 4.17805C9.76369 4.11978 9.69444 4.07366 9.61823 4.04234C9.54201 4.011=
+01 9.46034 3.99513 9.37794 3.99559C9.29554 3.99605 9.21406 4.01285 9.1382 4=
+.04502C9.06234 4.07719 8.99361 4.12409 8.936 4.183L7 6.118L5.064 4.183C4.94=
+673 4.06832 4.78896 4.00452 4.62494 4.00543C4.46092 4.00635 4.30388 4.07191=
+ 4.1879 4.1879C4.07191 4.30388 4.00635 4.46092 4.00543 4.62494C4.00452 4.78=
+896 4.06832 4.94673 4.183 5.064Z" fill=3D"#B1B1B1" fill-opacity=3D"0.32"></=
+path></g><defs><clipPath id=3D"clip0_2589_9951"><rect width=3D"14" height=
+=3D"14" fill=3D"white"></rect></clipPath></defs></svg></div></div><div clas=
+s=3D"imt-fb-more-buttons btn-animate" style=3D"margin-top: 10px; transform:=
+ translateX(60px);"><div class=3D" btn-animate" style=3D"position: relative=
+; pointer-events: all; display: inline-block;"><div><div class=3D"imt-fb-mo=
+re-button"><svg class=3D"imt-fb-icon" width=3D"22" height=3D"22" viewBox=3D=
+"0 0 22 22" fill=3D"none" xmlns=3D"http://www.w3.org/2000/svg" style=3D"wid=
+th: 22px; height: 22px;"><path d=3D"M16 7.66699H10.375" stroke=3D"currentCo=
+lor" stroke-width=3D"1.4" stroke-linecap=3D"round" stroke-linejoin=3D"round=
+"></path><path d=3D"M11.625 14.333L6 14.333" stroke=3D"currentColor" stroke=
+-width=3D"1.4" stroke-linecap=3D"round" stroke-linejoin=3D"round"></path><p=
+ath d=3D"M14.125 16C15.1605 16 16 15.1605 16 14.125C16 13.0895 15.1605 12.2=
+5 14.125 12.25C13.0895 12.25 12.25 13.0895 12.25 14.125C12.25 15.1605 13.08=
+95 16 14.125 16Z" stroke=3D"currentColor" stroke-width=3D"1.4" stroke-linec=
+ap=3D"round" stroke-linejoin=3D"round"></path><path d=3D"M7.875 9.75C8.9105=
+3 9.75 9.75 8.91053 9.75 7.875C9.75 6.83947 8.91053 6 7.875 6C6.83947 6 6 6=
+.83947 6 7.875C6 8.91053 6.83947 9.75 7.875 9.75Z" stroke=3D"currentColor" =
+stroke-width=3D"1.4" stroke-linecap=3D"round" stroke-linejoin=3D"round"></p=
+ath><rect x=3D"3" y=3D"3" width=3D"16" height=3D"16" rx=3D"1.66667" stroke=
+=3D"currentColor" stroke-width=3D"1.4"></rect></svg></div></div></div><div =
+class=3D" btn-animate" style=3D"position: relative; pointer-events: all; di=
+splay: inline-block;"><div><div class=3D"imt-fb-more-button"><svg class=3D"=
+imt-fb-feedback imt-fb-icon" width=3D"22" height=3D"22" viewBox=3D"0 0 22 2=
+2" fill=3D"none" xmlns=3D"http://www.w3.org/2000/svg"><path d=3D"M11.0003 1=
+4.2749C11.213 14.2749 11.3895 14.2047 11.5299 14.0643C11.6705 13.9239 11.74=
+08 13.7473 11.7408 13.5345C11.7408 13.3218 11.6705 13.1453 11.5299 13.0049C=
+11.3895 12.8645 11.213 12.7943 11.0003 12.7943C10.7877 12.7943 10.6111 12.8=
+645 10.4707 13.0049C10.3302 13.1453 10.2599 13.3218 10.2599 13.5345C10.2599=
+ 13.7473 10.3302 13.9239 10.4707 14.0643C10.6111 14.2047 10.7877 14.2749 11=
+.0003 14.2749ZM11.0003 11.0842C11.1954 11.0842 11.3587 11.0185 11.4903 10.8=
+869C11.622 10.7552 11.6878 10.5918 11.6878 10.3967V6.23645C11.6878 6.04135 =
+11.622 5.87803 11.4903 5.74649C11.3587 5.6148 11.1954 5.54895 11.0003 5.548=
+95C10.8052 5.54895 10.6419 5.6148 10.5104 5.74649C10.3787 5.87803 10.3128 6=
+.04135 10.3128 6.23645V10.3967C10.3128 10.5918 10.3787 10.7552 10.5104 10.8=
+869C10.6419 11.0185 10.8052 11.0842 11.0003 11.0842ZM5.53562 16.8311L3.7004=
+5 18.666C3.43966 18.9269 3.13968 18.9861 2.80051 18.8434C2.4615 18.7005 2.2=
+9199 18.4434 2.29199 18.072V4.73816C2.29199 4.27509 2.45241 3.88314 2.77324=
+ 3.5623C3.09408 3.24147 3.48603 3.08105 3.9491 3.08105H18.0516C18.5146 3.08=
+105 18.9066 3.24147 19.2274 3.5623C19.5482 3.88314 19.7087 4.27509 19.7087 =
+4.73816V15.174C19.7087 15.637 19.5482 16.029 19.2274 16.3498C18.9066 16.670=
+6 18.5146 16.8311 18.0516 16.8311H5.53562ZM4.95033 15.4561H18.0516C18.1221 =
+15.4561 18.1868 15.4266 18.2454 15.3678C18.3042 15.3092 18.3337 15.2445 18.=
+3337 15.174V4.73816C18.3337 4.66758 18.3042 4.60295 18.2454 4.54428C18.1868=
+ 4.48546 18.1221 4.45605 18.0516 4.45605H3.9491C3.87851 4.45605 3.81389 4.4=
+8546 3.75522 4.54428C3.6964 4.60295 3.66699 4.66758 3.66699 4.73816V16.7254=
+L4.95033 15.4561Z" fill=3D"currentColor"></path></svg></div></div></div></d=
+iv></div></div></template></div></html>
+------MultipartBoundary--05GFEk401LuvpJupVn9TqPANaqRvuJCmGyqZG4InH7----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://search.r-project.org/CRAN/refmans/designmatch/html/R.css
+
+@charset "utf-8";
+
+@media screen {
+  .container { padding-right: 10px; padding-left: 10px; margin-right: auto;=
+ margin-left: auto; max-width: 900px; }
+}
+
+.rimage img { width: 96%; margin-left: 2%; }
+
+.katex { font-size: 1.1em; }
+
+code { color: inherit; background: inherit; }
+
+body { line-height: 1.4; background: white; color: black; }
+
+a:link { background: white; color: blue; }
+
+a:visited { background: white; color: rgb(128, 0, 128); }
+
+h1 { background: white; color: rgb(140, 140, 140); font-family: monospace; =
+font-size: 1.4em; text-align: center; }
+
+h2 { background: white; color: rgb(102, 102, 102); font-family: monospace; =
+font-size: 1.2em; text-align: center; }
+
+h3 { background: white; color: rgb(102, 102, 102); font-family: monospace; =
+font-size: 1.2em; }
+
+h4 { background: white; color: rgb(102, 102, 102); font-family: monospace; =
+font-style: italic; font-size: 1.2em; }
+
+h5 { background: white; color: rgb(102, 102, 102); font-family: monospace; =
+}
+
+h6 { background: white; color: rgb(102, 102, 102); font-family: monospace; =
+font-style: italic; }
+
+img.toplogo { width: 4em; vertical-align: middle; }
+
+img.arrow { width: 30px; height: 30px; border: 0px; }
+
+span.acronym { font-size: small; }
+
+span.env { font-family: monospace; }
+
+span.file { font-family: monospace; }
+
+span.option { font-family: monospace; }
+
+span.pkg { font-weight: bold; }
+
+span.samp { font-family: monospace; }
+
+div.vignettes a:hover { background: rgb(217, 217, 217); }
+
+tr { vertical-align: top; }
+
+span.rlang { font-family: "Courier New", Courier; color: rgb(102, 102, 102)=
+; }
+------MultipartBoundary--05GFEk401LuvpJupVn9TqPANaqRvuJCmGyqZG4InH7----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://cdn.jsdelivr.net/npm/katex@0.15.3/dist/katex.min.css
+
+@charset "utf-8";
+
+@font-face { font-family: KaTeX_AMS; font-style: normal; font-weight: 400; =
+src: url("fonts/KaTeX_AMS-Regular.woff2") format("woff2"), url("fonts/KaTeX=
+_AMS-Regular.woff") format("woff"), url("fonts/KaTeX_AMS-Regular.ttf") form=
+at("truetype"); }
+
+@font-face { font-family: KaTeX_Caligraphic; font-style: normal; font-weigh=
+t: 700; src: url("fonts/KaTeX_Caligraphic-Bold.woff2") format("woff2"), url=
+("fonts/KaTeX_Caligraphic-Bold.woff") format("woff"), url("fonts/KaTeX_Cali=
+graphic-Bold.ttf") format("truetype"); }
+
+@font-face { font-family: KaTeX_Caligraphic; font-style: normal; font-weigh=
+t: 400; src: url("fonts/KaTeX_Caligraphic-Regular.woff2") format("woff2"), =
+url("fonts/KaTeX_Caligraphic-Regular.woff") format("woff"), url("fonts/KaTe=
+X_Caligraphic-Regular.ttf") format("truetype"); }
+
+@font-face { font-family: KaTeX_Fraktur; font-style: normal; font-weight: 7=
+00; src: url("fonts/KaTeX_Fraktur-Bold.woff2") format("woff2"), url("fonts/=
+KaTeX_Fraktur-Bold.woff") format("woff"), url("fonts/KaTeX_Fraktur-Bold.ttf=
+") format("truetype"); }
+
+@font-face { font-family: KaTeX_Fraktur; font-style: normal; font-weight: 4=
+00; src: url("fonts/KaTeX_Fraktur-Regular.woff2") format("woff2"), url("fon=
+ts/KaTeX_Fraktur-Regular.woff") format("woff"), url("fonts/KaTeX_Fraktur-Re=
+gular.ttf") format("truetype"); }
+
+@font-face { font-family: KaTeX_Main; font-style: normal; font-weight: 700;=
+ src: url("fonts/KaTeX_Main-Bold.woff2") format("woff2"), url("fonts/KaTeX_=
+Main-Bold.woff") format("woff"), url("fonts/KaTeX_Main-Bold.ttf") format("t=
+ruetype"); }
+
+@font-face { font-family: KaTeX_Main; font-style: italic; font-weight: 700;=
+ src: url("fonts/KaTeX_Main-BoldItalic.woff2") format("woff2"), url("fonts/=
+KaTeX_Main-BoldItalic.woff") format("woff"), url("fonts/KaTeX_Main-BoldItal=
+ic.ttf") format("truetype"); }
+
+@font-face { font-family: KaTeX_Main; font-style: italic; font-weight: 400;=
+ src: url("fonts/KaTeX_Main-Italic.woff2") format("woff2"), url("fonts/KaTe=
+X_Main-Italic.woff") format("woff"), url("fonts/KaTeX_Main-Italic.ttf") for=
+mat("truetype"); }
+
+@font-face { font-family: KaTeX_Main; font-style: normal; font-weight: 400;=
+ src: url("fonts/KaTeX_Main-Regular.woff2") format("woff2"), url("fonts/KaT=
+eX_Main-Regular.woff") format("woff"), url("fonts/KaTeX_Main-Regular.ttf") =
+format("truetype"); }
+
+@font-face { font-family: KaTeX_Math; font-style: italic; font-weight: 700;=
+ src: url("fonts/KaTeX_Math-BoldItalic.woff2") format("woff2"), url("fonts/=
+KaTeX_Math-BoldItalic.woff") format("woff"), url("fonts/KaTeX_Math-BoldItal=
+ic.ttf") format("truetype"); }
+
+@font-face { font-family: KaTeX_Math; font-style: italic; font-weight: 400;=
+ src: url("fonts/KaTeX_Math-Italic.woff2") format("woff2"), url("fonts/KaTe=
+X_Math-Italic.woff") format("woff"), url("fonts/KaTeX_Math-Italic.ttf") for=
+mat("truetype"); }
+
+@font-face { font-family: KaTeX_SansSerif; font-style: normal; font-weight:=
+ 700; src: url("fonts/KaTeX_SansSerif-Bold.woff2") format("woff2"), url("fo=
+nts/KaTeX_SansSerif-Bold.woff") format("woff"), url("fonts/KaTeX_SansSerif-=
+Bold.ttf") format("truetype"); }
+
+@font-face { font-family: KaTeX_SansSerif; font-style: italic; font-weight:=
+ 400; src: url("fonts/KaTeX_SansSerif-Italic.woff2") format("woff2"), url("=
+fonts/KaTeX_SansSerif-Italic.woff") format("woff"), url("fonts/KaTeX_SansSe=
+rif-Italic.ttf") format("truetype"); }
+
+@font-face { font-family: KaTeX_SansSerif; font-style: normal; font-weight:=
+ 400; src: url("fonts/KaTeX_SansSerif-Regular.woff2") format("woff2"), url(=
+"fonts/KaTeX_SansSerif-Regular.woff") format("woff"), url("fonts/KaTeX_Sans=
+Serif-Regular.ttf") format("truetype"); }
+
+@font-face { font-family: KaTeX_Script; font-style: normal; font-weight: 40=
+0; src: url("fonts/KaTeX_Script-Regular.woff2") format("woff2"), url("fonts=
+/KaTeX_Script-Regular.woff") format("woff"), url("fonts/KaTeX_Script-Regula=
+r.ttf") format("truetype"); }
+
+@font-face { font-family: KaTeX_Size1; font-style: normal; font-weight: 400=
+; src: url("fonts/KaTeX_Size1-Regular.woff2") format("woff2"), url("fonts/K=
+aTeX_Size1-Regular.woff") format("woff"), url("fonts/KaTeX_Size1-Regular.tt=
+f") format("truetype"); }
+
+@font-face { font-family: KaTeX_Size2; font-style: normal; font-weight: 400=
+; src: url("fonts/KaTeX_Size2-Regular.woff2") format("woff2"), url("fonts/K=
+aTeX_Size2-Regular.woff") format("woff"), url("fonts/KaTeX_Size2-Regular.tt=
+f") format("truetype"); }
+
+@font-face { font-family: KaTeX_Size3; font-style: normal; font-weight: 400=
+; src: url("fonts/KaTeX_Size3-Regular.woff2") format("woff2"), url("fonts/K=
+aTeX_Size3-Regular.woff") format("woff"), url("fonts/KaTeX_Size3-Regular.tt=
+f") format("truetype"); }
+
+@font-face { font-family: KaTeX_Size4; font-style: normal; font-weight: 400=
+; src: url("fonts/KaTeX_Size4-Regular.woff2") format("woff2"), url("fonts/K=
+aTeX_Size4-Regular.woff") format("woff"), url("fonts/KaTeX_Size4-Regular.tt=
+f") format("truetype"); }
+
+@font-face { font-family: KaTeX_Typewriter; font-style: normal; font-weight=
+: 400; src: url("fonts/KaTeX_Typewriter-Regular.woff2") format("woff2"), ur=
+l("fonts/KaTeX_Typewriter-Regular.woff") format("woff"), url("fonts/KaTeX_T=
+ypewriter-Regular.ttf") format("truetype"); }
+
+.katex { text-rendering: auto; font: 1.21em / 1.2 KaTeX_Main, "Times New Ro=
+man", serif; text-indent: 0px; }
+
+.katex * { border-color: currentcolor; }
+
+.katex .katex-version::after { content: "0.15.3"; }
+
+.katex .katex-mathml { clip: rect(1px, 1px, 1px, 1px); border: 0px; height:=
+ 1px; overflow: hidden; padding: 0px; position: absolute; width: 1px; }
+
+.katex .katex-html > .newline { display: block; }
+
+.katex .base { position: relative; white-space: nowrap; width: min-content;=
+ }
+
+.katex .base, .katex .strut { display: inline-block; }
+
+.katex .textbf { font-weight: 700; }
+
+.katex .textit { font-style: italic; }
+
+.katex .textrm { font-family: KaTeX_Main; }
+
+.katex .textsf { font-family: KaTeX_SansSerif; }
+
+.katex .texttt { font-family: KaTeX_Typewriter; }
+
+.katex .mathnormal { font-family: KaTeX_Math; font-style: italic; }
+
+.katex .mathit { font-family: KaTeX_Main; font-style: italic; }
+
+.katex .mathrm { font-style: normal; }
+
+.katex .mathbf { font-family: KaTeX_Main; font-weight: 700; }
+
+.katex .boldsymbol { font-family: KaTeX_Math; font-style: italic; font-weig=
+ht: 700; }
+
+.katex .amsrm, .katex .mathbb, .katex .textbb { font-family: KaTeX_AMS; }
+
+.katex .mathcal { font-family: KaTeX_Caligraphic; }
+
+.katex .mathfrak, .katex .textfrak { font-family: KaTeX_Fraktur; }
+
+.katex .mathtt { font-family: KaTeX_Typewriter; }
+
+.katex .mathscr, .katex .textscr { font-family: KaTeX_Script; }
+
+.katex .mathsf, .katex .textsf { font-family: KaTeX_SansSerif; }
+
+.katex .mathboldsf, .katex .textboldsf { font-family: KaTeX_SansSerif; font=
+-weight: 700; }
+
+.katex .mathitsf, .katex .textitsf { font-family: KaTeX_SansSerif; font-sty=
+le: italic; }
+
+.katex .mainrm { font-family: KaTeX_Main; font-style: normal; }
+
+.katex .vlist-t { border-collapse: collapse; display: inline-table; table-l=
+ayout: fixed; }
+
+.katex .vlist-r { display: table-row; }
+
+.katex .vlist { display: table-cell; position: relative; vertical-align: bo=
+ttom; }
+
+.katex .vlist > span { display: block; height: 0px; position: relative; }
+
+.katex .vlist > span > span { display: inline-block; }
+
+.katex .vlist > span > .pstrut { overflow: hidden; width: 0px; }
+
+.katex .vlist-t2 { margin-right: -2px; }
+
+.katex .vlist-s { display: table-cell; font-size: 1px; min-width: 2px; vert=
+ical-align: bottom; width: 2px; }
+
+.katex .vbox { align-items: baseline; display: inline-flex; flex-direction:=
+ column; }
+
+.katex .hbox { width: 100%; }
+
+.katex .hbox, .katex .thinbox { display: inline-flex; flex-direction: row; =
+}
+
+.katex .thinbox { max-width: 0px; width: 0px; }
+
+.katex .msupsub { text-align: left; }
+
+.katex .mfrac > span > span { text-align: center; }
+
+.katex .mfrac .frac-line { border-bottom-style: solid; display: inline-bloc=
+k; width: 100%; }
+
+.katex .hdashline, .katex .hline, .katex .mfrac .frac-line, .katex .overlin=
+e .overline-line, .katex .rule, .katex .underline .underline-line { min-hei=
+ght: 1px; }
+
+.katex .mspace { display: inline-block; }
+
+.katex .clap, .katex .llap, .katex .rlap { position: relative; width: 0px; =
+}
+
+.katex .clap > .inner, .katex .llap > .inner, .katex .rlap > .inner { posit=
+ion: absolute; }
+
+.katex .clap > .fix, .katex .llap > .fix, .katex .rlap > .fix { display: in=
+line-block; }
+
+.katex .llap > .inner { right: 0px; }
+
+.katex .clap > .inner, .katex .rlap > .inner { left: 0px; }
+
+.katex .clap > .inner > span { margin-left: -50%; margin-right: 50%; }
+
+.katex .rule { border: 0px solid; display: inline-block; position: relative=
+; }
+
+.katex .hline, .katex .overline .overline-line, .katex .underline .underlin=
+e-line { border-bottom-style: solid; display: inline-block; width: 100%; }
+
+.katex .hdashline { border-bottom-style: dashed; display: inline-block; wid=
+th: 100%; }
+
+.katex .sqrt > .root { margin-left: 0.277778em; margin-right: -0.555556em; =
+}
+
+.katex .fontsize-ensurer.reset-size1.size1, .katex .sizing.reset-size1.size=
+1 { font-size: 1em; }
+
+.katex .fontsize-ensurer.reset-size1.size2, .katex .sizing.reset-size1.size=
+2 { font-size: 1.2em; }
+
+.katex .fontsize-ensurer.reset-size1.size3, .katex .sizing.reset-size1.size=
+3 { font-size: 1.4em; }
+
+.katex .fontsize-ensurer.reset-size1.size4, .katex .sizing.reset-size1.size=
+4 { font-size: 1.6em; }
+
+.katex .fontsize-ensurer.reset-size1.size5, .katex .sizing.reset-size1.size=
+5 { font-size: 1.8em; }
+
+.katex .fontsize-ensurer.reset-size1.size6, .katex .sizing.reset-size1.size=
+6 { font-size: 2em; }
+
+.katex .fontsize-ensurer.reset-size1.size7, .katex .sizing.reset-size1.size=
+7 { font-size: 2.4em; }
+
+.katex .fontsize-ensurer.reset-size1.size8, .katex .sizing.reset-size1.size=
+8 { font-size: 2.88em; }
+
+.katex .fontsize-ensurer.reset-size1.size9, .katex .sizing.reset-size1.size=
+9 { font-size: 3.456em; }
+
+.katex .fontsize-ensurer.reset-size1.size10, .katex .sizing.reset-size1.siz=
+e10 { font-size: 4.148em; }
+
+.katex .fontsize-ensurer.reset-size1.size11, .katex .sizing.reset-size1.siz=
+e11 { font-size: 4.976em; }
+
+.katex .fontsize-ensurer.reset-size2.size1, .katex .sizing.reset-size2.size=
+1 { font-size: 0.833333em; }
+
+.katex .fontsize-ensurer.reset-size2.size2, .katex .sizing.reset-size2.size=
+2 { font-size: 1em; }
+
+.katex .fontsize-ensurer.reset-size2.size3, .katex .sizing.reset-size2.size=
+3 { font-size: 1.16667em; }
+
+.katex .fontsize-ensurer.reset-size2.size4, .katex .sizing.reset-size2.size=
+4 { font-size: 1.33333em; }
+
+.katex .fontsize-ensurer.reset-size2.size5, .katex .sizing.reset-size2.size=
+5 { font-size: 1.5em; }
+
+.katex .fontsize-ensurer.reset-size2.size6, .katex .sizing.reset-size2.size=
+6 { font-size: 1.66667em; }
+
+.katex .fontsize-ensurer.reset-size2.size7, .katex .sizing.reset-size2.size=
+7 { font-size: 2em; }
+
+.katex .fontsize-ensurer.reset-size2.size8, .katex .sizing.reset-size2.size=
+8 { font-size: 2.4em; }
+
+.katex .fontsize-ensurer.reset-size2.size9, .katex .sizing.reset-size2.size=
+9 { font-size: 2.88em; }
+
+.katex .fontsize-ensurer.reset-size2.size10, .katex .sizing.reset-size2.siz=
+e10 { font-size: 3.45667em; }
+
+.katex .fontsize-ensurer.reset-size2.size11, .katex .sizing.reset-size2.siz=
+e11 { font-size: 4.14667em; }
+
+.katex .fontsize-ensurer.reset-size3.size1, .katex .sizing.reset-size3.size=
+1 { font-size: 0.714286em; }
+
+.katex .fontsize-ensurer.reset-size3.size2, .katex .sizing.reset-size3.size=
+2 { font-size: 0.857143em; }
+
+.katex .fontsize-ensurer.reset-size3.size3, .katex .sizing.reset-size3.size=
+3 { font-size: 1em; }
+
+.katex .fontsize-ensurer.reset-size3.size4, .katex .sizing.reset-size3.size=
+4 { font-size: 1.14286em; }
+
+.katex .fontsize-ensurer.reset-size3.size5, .katex .sizing.reset-size3.size=
+5 { font-size: 1.28571em; }
+
+.katex .fontsize-ensurer.reset-size3.size6, .katex .sizing.reset-size3.size=
+6 { font-size: 1.42857em; }
+
+.katex .fontsize-ensurer.reset-size3.size7, .katex .sizing.reset-size3.size=
+7 { font-size: 1.71429em; }
+
+.katex .fontsize-ensurer.reset-size3.size8, .katex .sizing.reset-size3.size=
+8 { font-size: 2.05714em; }
+
+.katex .fontsize-ensurer.reset-size3.size9, .katex .sizing.reset-size3.size=
+9 { font-size: 2.46857em; }
+
+.katex .fontsize-ensurer.reset-size3.size10, .katex .sizing.reset-size3.siz=
+e10 { font-size: 2.96286em; }
+
+.katex .fontsize-ensurer.reset-size3.size11, .katex .sizing.reset-size3.siz=
+e11 { font-size: 3.55429em; }
+
+.katex .fontsize-ensurer.reset-size4.size1, .katex .sizing.reset-size4.size=
+1 { font-size: 0.625em; }
+
+.katex .fontsize-ensurer.reset-size4.size2, .katex .sizing.reset-size4.size=
+2 { font-size: 0.75em; }
+
+.katex .fontsize-ensurer.reset-size4.size3, .katex .sizing.reset-size4.size=
+3 { font-size: 0.875em; }
+
+.katex .fontsize-ensurer.reset-size4.size4, .katex .sizing.reset-size4.size=
+4 { font-size: 1em; }
+
+.katex .fontsize-ensurer.reset-size4.size5, .katex .sizing.reset-size4.size=
+5 { font-size: 1.125em; }
+
+.katex .fontsize-ensurer.reset-size4.size6, .katex .sizing.reset-size4.size=
+6 { font-size: 1.25em; }
+
+.katex .fontsize-ensurer.reset-size4.size7, .katex .sizing.reset-size4.size=
+7 { font-size: 1.5em; }
+
+.katex .fontsize-ensurer.reset-size4.size8, .katex .sizing.reset-size4.size=
+8 { font-size: 1.8em; }
+
+.katex .fontsize-ensurer.reset-size4.size9, .katex .sizing.reset-size4.size=
+9 { font-size: 2.16em; }
+
+.katex .fontsize-ensurer.reset-size4.size10, .katex .sizing.reset-size4.siz=
+e10 { font-size: 2.5925em; }
+
+.katex .fontsize-ensurer.reset-size4.size11, .katex .sizing.reset-size4.siz=
+e11 { font-size: 3.11em; }
+
+.katex .fontsize-ensurer.reset-size5.size1, .katex .sizing.reset-size5.size=
+1 { font-size: 0.555556em; }
+
+.katex .fontsize-ensurer.reset-size5.size2, .katex .sizing.reset-size5.size=
+2 { font-size: 0.666667em; }
+
+.katex .fontsize-ensurer.reset-size5.size3, .katex .sizing.reset-size5.size=
+3 { font-size: 0.777778em; }
+
+.katex .fontsize-ensurer.reset-size5.size4, .katex .sizing.reset-size5.size=
+4 { font-size: 0.888889em; }
+
+.katex .fontsize-ensurer.reset-size5.size5, .katex .sizing.reset-size5.size=
+5 { font-size: 1em; }
+
+.katex .fontsize-ensurer.reset-size5.size6, .katex .sizing.reset-size5.size=
+6 { font-size: 1.11111em; }
+
+.katex .fontsize-ensurer.reset-size5.size7, .katex .sizing.reset-size5.size=
+7 { font-size: 1.33333em; }
+
+.katex .fontsize-ensurer.reset-size5.size8, .katex .sizing.reset-size5.size=
+8 { font-size: 1.6em; }
+
+.katex .fontsize-ensurer.reset-size5.size9, .katex .sizing.reset-size5.size=
+9 { font-size: 1.92em; }
+
+.katex .fontsize-ensurer.reset-size5.size10, .katex .sizing.reset-size5.siz=
+e10 { font-size: 2.30444em; }
+
+.katex .fontsize-ensurer.reset-size5.size11, .katex .sizing.reset-size5.siz=
+e11 { font-size: 2.76444em; }
+
+.katex .fontsize-ensurer.reset-size6.size1, .katex .sizing.reset-size6.size=
+1 { font-size: 0.5em; }
+
+.katex .fontsize-ensurer.reset-size6.size2, .katex .sizing.reset-size6.size=
+2 { font-size: 0.6em; }
+
+.katex .fontsize-ensurer.reset-size6.size3, .katex .sizing.reset-size6.size=
+3 { font-size: 0.7em; }
+
+.katex .fontsize-ensurer.reset-size6.size4, .katex .sizing.reset-size6.size=
+4 { font-size: 0.8em; }
+
+.katex .fontsize-ensurer.reset-size6.size5, .katex .sizing.reset-size6.size=
+5 { font-size: 0.9em; }
+
+.katex .fontsize-ensurer.reset-size6.size6, .katex .sizing.reset-size6.size=
+6 { font-size: 1em; }
+
+.katex .fontsize-ensurer.reset-size6.size7, .katex .sizing.reset-size6.size=
+7 { font-size: 1.2em; }
+
+.katex .fontsize-ensurer.reset-size6.size8, .katex .sizing.reset-size6.size=
+8 { font-size: 1.44em; }
+
+.katex .fontsize-ensurer.reset-size6.size9, .katex .sizing.reset-size6.size=
+9 { font-size: 1.728em; }
+
+.katex .fontsize-ensurer.reset-size6.size10, .katex .sizing.reset-size6.siz=
+e10 { font-size: 2.074em; }
+
+.katex .fontsize-ensurer.reset-size6.size11, .katex .sizing.reset-size6.siz=
+e11 { font-size: 2.488em; }
+
+.katex .fontsize-ensurer.reset-size7.size1, .katex .sizing.reset-size7.size=
+1 { font-size: 0.416667em; }
+
+.katex .fontsize-ensurer.reset-size7.size2, .katex .sizing.reset-size7.size=
+2 { font-size: 0.5em; }
+
+.katex .fontsize-ensurer.reset-size7.size3, .katex .sizing.reset-size7.size=
+3 { font-size: 0.583333em; }
+
+.katex .fontsize-ensurer.reset-size7.size4, .katex .sizing.reset-size7.size=
+4 { font-size: 0.666667em; }
+
+.katex .fontsize-ensurer.reset-size7.size5, .katex .sizing.reset-size7.size=
+5 { font-size: 0.75em; }
+
+.katex .fontsize-ensurer.reset-size7.size6, .katex .sizing.reset-size7.size=
+6 { font-size: 0.833333em; }
+
+.katex .fontsize-ensurer.reset-size7.size7, .katex .sizing.reset-size7.size=
+7 { font-size: 1em; }
+
+.katex .fontsize-ensurer.reset-size7.size8, .katex .sizing.reset-size7.size=
+8 { font-size: 1.2em; }
+
+.katex .fontsize-ensurer.reset-size7.size9, .katex .sizing.reset-size7.size=
+9 { font-size: 1.44em; }
+
+.katex .fontsize-ensurer.reset-size7.size10, .katex .sizing.reset-size7.siz=
+e10 { font-size: 1.72833em; }
+
+.katex .fontsize-ensurer.reset-size7.size11, .katex .sizing.reset-size7.siz=
+e11 { font-size: 2.07333em; }
+
+.katex .fontsize-ensurer.reset-size8.size1, .katex .sizing.reset-size8.size=
+1 { font-size: 0.347222em; }
+
+.katex .fontsize-ensurer.reset-size8.size2, .katex .sizing.reset-size8.size=
+2 { font-size: 0.416667em; }
+
+.katex .fontsize-ensurer.reset-size8.size3, .katex .sizing.reset-size8.size=
+3 { font-size: 0.486111em; }
+
+.katex .fontsize-ensurer.reset-size8.size4, .katex .sizing.reset-size8.size=
+4 { font-size: 0.555556em; }
+
+.katex .fontsize-ensurer.reset-size8.size5, .katex .sizing.reset-size8.size=
+5 { font-size: 0.625em; }
+
+.katex .fontsize-ensurer.reset-size8.size6, .katex .sizing.reset-size8.size=
+6 { font-size: 0.694444em; }
+
+.katex .fontsize-ensurer.reset-size8.size7, .katex .sizing.reset-size8.size=
+7 { font-size: 0.833333em; }
+
+.katex .fontsize-ensurer.reset-size8.size8, .katex .sizing.reset-size8.size=
+8 { font-size: 1em; }
+
+.katex .fontsize-ensurer.reset-size8.size9, .katex .sizing.reset-size8.size=
+9 { font-size: 1.2em; }
+
+.katex .fontsize-ensurer.reset-size8.size10, .katex .sizing.reset-size8.siz=
+e10 { font-size: 1.44028em; }
+
+.katex .fontsize-ensurer.reset-size8.size11, .katex .sizing.reset-size8.siz=
+e11 { font-size: 1.72778em; }
+
+.katex .fontsize-ensurer.reset-size9.size1, .katex .sizing.reset-size9.size=
+1 { font-size: 0.289352em; }
+
+.katex .fontsize-ensurer.reset-size9.size2, .katex .sizing.reset-size9.size=
+2 { font-size: 0.347222em; }
+
+.katex .fontsize-ensurer.reset-size9.size3, .katex .sizing.reset-size9.size=
+3 { font-size: 0.405093em; }
+
+.katex .fontsize-ensurer.reset-size9.size4, .katex .sizing.reset-size9.size=
+4 { font-size: 0.462963em; }
+
+.katex .fontsize-ensurer.reset-size9.size5, .katex .sizing.reset-size9.size=
+5 { font-size: 0.520833em; }
+
+.katex .fontsize-ensurer.reset-size9.size6, .katex .sizing.reset-size9.size=
+6 { font-size: 0.578704em; }
+
+.katex .fontsize-ensurer.reset-size9.size7, .katex .sizing.reset-size9.size=
+7 { font-size: 0.694444em; }
+
+.katex .fontsize-ensurer.reset-size9.size8, .katex .sizing.reset-size9.size=
+8 { font-size: 0.833333em; }
+
+.katex .fontsize-ensurer.reset-size9.size9, .katex .sizing.reset-size9.size=
+9 { font-size: 1em; }
+
+.katex .fontsize-ensurer.reset-size9.size10, .katex .sizing.reset-size9.siz=
+e10 { font-size: 1.20023em; }
+
+.katex .fontsize-ensurer.reset-size9.size11, .katex .sizing.reset-size9.siz=
+e11 { font-size: 1.43981em; }
+
+.katex .fontsize-ensurer.reset-size10.size1, .katex .sizing.reset-size10.si=
+ze1 { font-size: 0.24108em; }
+
+.katex .fontsize-ensurer.reset-size10.size2, .katex .sizing.reset-size10.si=
+ze2 { font-size: 0.289296em; }
+
+.katex .fontsize-ensurer.reset-size10.size3, .katex .sizing.reset-size10.si=
+ze3 { font-size: 0.337512em; }
+
+.katex .fontsize-ensurer.reset-size10.size4, .katex .sizing.reset-size10.si=
+ze4 { font-size: 0.385728em; }
+
+.katex .fontsize-ensurer.reset-size10.size5, .katex .sizing.reset-size10.si=
+ze5 { font-size: 0.433944em; }
+
+.katex .fontsize-ensurer.reset-size10.size6, .katex .sizing.reset-size10.si=
+ze6 { font-size: 0.48216em; }
+
+.katex .fontsize-ensurer.reset-size10.size7, .katex .sizing.reset-size10.si=
+ze7 { font-size: 0.578592em; }
+
+.katex .fontsize-ensurer.reset-size10.size8, .katex .sizing.reset-size10.si=
+ze8 { font-size: 0.694311em; }
+
+.katex .fontsize-ensurer.reset-size10.size9, .katex .sizing.reset-size10.si=
+ze9 { font-size: 0.833173em; }
+
+.katex .fontsize-ensurer.reset-size10.size10, .katex .sizing.reset-size10.s=
+ize10 { font-size: 1em; }
+
+.katex .fontsize-ensurer.reset-size10.size11, .katex .sizing.reset-size10.s=
+ize11 { font-size: 1.19961em; }
+
+.katex .fontsize-ensurer.reset-size11.size1, .katex .sizing.reset-size11.si=
+ze1 { font-size: 0.200965em; }
+
+.katex .fontsize-ensurer.reset-size11.size2, .katex .sizing.reset-size11.si=
+ze2 { font-size: 0.241158em; }
+
+.katex .fontsize-ensurer.reset-size11.size3, .katex .sizing.reset-size11.si=
+ze3 { font-size: 0.28135em; }
+
+.katex .fontsize-ensurer.reset-size11.size4, .katex .sizing.reset-size11.si=
+ze4 { font-size: 0.321543em; }
+
+.katex .fontsize-ensurer.reset-size11.size5, .katex .sizing.reset-size11.si=
+ze5 { font-size: 0.361736em; }
+
+.katex .fontsize-ensurer.reset-size11.size6, .katex .sizing.reset-size11.si=
+ze6 { font-size: 0.401929em; }
+
+.katex .fontsize-ensurer.reset-size11.size7, .katex .sizing.reset-size11.si=
+ze7 { font-size: 0.482315em; }
+
+.katex .fontsize-ensurer.reset-size11.size8, .katex .sizing.reset-size11.si=
+ze8 { font-size: 0.578778em; }
+
+.katex .fontsize-ensurer.reset-size11.size9, .katex .sizing.reset-size11.si=
+ze9 { font-size: 0.694534em; }
+
+.katex .fontsize-ensurer.reset-size11.size10, .katex .sizing.reset-size11.s=
+ize10 { font-size: 0.833601em; }
+
+.katex .fontsize-ensurer.reset-size11.size11, .katex .sizing.reset-size11.s=
+ize11 { font-size: 1em; }
+
+.katex .delimsizing.size1 { font-family: KaTeX_Size1; }
+
+.katex .delimsizing.size2 { font-family: KaTeX_Size2; }
+
+.katex .delimsizing.size3 { font-family: KaTeX_Size3; }
+
+.katex .delimsizing.size4 { font-family: KaTeX_Size4; }
+
+.katex .delimsizing.mult .delim-size1 > span { font-family: KaTeX_Size1; }
+
+.katex .delimsizing.mult .delim-size4 > span { font-family: KaTeX_Size4; }
+
+.katex .nulldelimiter { display: inline-block; width: 0.12em; }
+
+.katex .delimcenter, .katex .op-symbol { position: relative; }
+
+.katex .op-symbol.small-op { font-family: KaTeX_Size1; }
+
+.katex .op-symbol.large-op { font-family: KaTeX_Size2; }
+
+.katex .accent > .vlist-t, .katex .op-limits > .vlist-t { text-align: cente=
+r; }
+
+.katex .accent .accent-body { position: relative; }
+
+.katex .accent .accent-body:not(.accent-full) { width: 0px; }
+
+.katex .overlay { display: block; }
+
+.katex .mtable .vertical-separator { display: inline-block; min-width: 1px;=
+ }
+
+.katex .mtable .arraycolsep { display: inline-block; }
+
+.katex .mtable .col-align-c > .vlist-t { text-align: center; }
+
+.katex .mtable .col-align-l > .vlist-t { text-align: left; }
+
+.katex .mtable .col-align-r > .vlist-t { text-align: right; }
+
+.katex .svg-align { text-align: left; }
+
+.katex svg { fill: currentcolor; stroke: currentcolor; fill-rule: nonzero; =
+fill-opacity: 1; stroke-width: 1; stroke-linecap: butt; stroke-linejoin: mi=
+ter; stroke-miterlimit: 4; stroke-dasharray: none; stroke-dashoffset: 0; st=
+roke-opacity: 1; display: block; height: inherit; position: absolute; width=
+: 100%; }
+
+.katex svg path { stroke: none; }
+
+.katex img { border-style: none; max-height: none; max-width: none; min-hei=
+ght: 0px; min-width: 0px; }
+
+.katex .stretchy { display: block; overflow: hidden; position: relative; wi=
+dth: 100%; }
+
+.katex .stretchy::after, .katex .stretchy::before { content: ""; }
+
+.katex .hide-tail { overflow: hidden; position: relative; width: 100%; }
+
+.katex .halfarrow-left { left: 0px; overflow: hidden; position: absolute; w=
+idth: 50.2%; }
+
+.katex .halfarrow-right { overflow: hidden; position: absolute; right: 0px;=
+ width: 50.2%; }
+
+.katex .brace-left { left: 0px; overflow: hidden; position: absolute; width=
+: 25.1%; }
+
+.katex .brace-center { left: 25%; overflow: hidden; position: absolute; wid=
+th: 50%; }
+
+.katex .brace-right { overflow: hidden; position: absolute; right: 0px; wid=
+th: 25.1%; }
+
+.katex .x-arrow-pad { padding: 0px 0.5em; }
+
+.katex .cd-arrow-pad { padding: 0px 0.55556em 0px 0.27778em; }
+
+.katex .mover, .katex .munder, .katex .x-arrow { text-align: center; }
+
+.katex .boxpad { padding: 0px 0.3em; }
+
+.katex .fbox, .katex .fcolorbox { border: 0.04em solid; box-sizing: border-=
+box; }
+
+.katex .cancel-pad { padding: 0px 0.2em; }
+
+.katex .cancel-lap { margin-left: -0.2em; margin-right: -0.2em; }
+
+.katex .sout { border-bottom-style: solid; border-bottom-width: 0.08em; }
+
+.katex .angl { border-right: 0.049em solid; border-top: 0.049em solid; box-=
+sizing: border-box; margin-right: 0.03889em; }
+
+.katex .anglpad { padding: 0px 0.03889em; }
+
+.katex .eqn-num::before { content: "(" counter(katexEqnNo) ")"; counter-inc=
+rement: katexEqnNo 1; }
+
+.katex .mml-eqn-num::before { content: "(" counter(mmlEqnNo) ")"; counter-i=
+ncrement: mmlEqnNo 1; }
+
+.katex .mtr-glue { width: 50%; }
+
+.katex .cd-vert-arrow { display: inline-block; position: relative; }
+
+.katex .cd-label-left { display: inline-block; position: absolute; right: c=
+alc(50% + 0.3em); text-align: left; }
+
+.katex .cd-label-right { display: inline-block; left: calc(50% + 0.3em); po=
+sition: absolute; text-align: right; }
+
+.katex-display { display: block; margin: 1em 0px; text-align: center; }
+
+.katex-display > .katex { display: block; text-align: center; white-space: =
+nowrap; }
+
+.katex-display > .katex > .katex-html { display: block; position: relative;=
+ }
+
+.katex-display > .katex > .katex-html > .tag { position: absolute; right: 0=
+px; }
+
+.katex-display.leqno > .katex > .katex-html > .tag { left: 0px; right: auto=
+; }
+
+.katex-display.fleqn > .katex { padding-left: 2em; text-align: left; }
+
+body { counter-reset: katexEqnNo 0 mmlEqnNo 0; }
+------MultipartBoundary--05GFEk401LuvpJupVn9TqPANaqRvuJCmGyqZG4InH7----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-9574ef54-4f7f-4849-ac68-123ed431a0cc@mhtml.blink
+
+@charset "utf-8";
+
+.immersive-translate-target-wrapper[dir=3D"rtl"] { text-align: right; displ=
+ay: block !important; }
+
+[dir=3D"rtl"] .immersive-translate-target-wrapper:not([dir]) { text-align: =
+left; direction: ltr; }
+
+.immersive-translate-target-wrapper { word-break: break-word; user-select: =
+text; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-block-wrapper-=
+theme-dividingLine::before { display: block; }
+
+[imt-trans-position=3D"before"] .immersive-translate-target-translation-blo=
+ck-wrapper { display: block !important; }
+------MultipartBoundary--05GFEk401LuvpJupVn9TqPANaqRvuJCmGyqZG4InH7----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-47938c0b-5af8-49b9-a4b7-9b9fa7b6d63f@mhtml.blink
+
+@charset "utf-8";
+
+:root {
+  --immersive-translate-theme-thinDashed-borderColor: #1c1c1c;
+  & .immersive-translate-target-inner { font-family: inherit; }
+  & .immersive-translate-target-inner { font-family: inherit; }
+}
+------MultipartBoundary--05GFEk401LuvpJupVn9TqPANaqRvuJCmGyqZG4InH7----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-8d92158f-912e-4a2f-97f6-1d701368a89b@mhtml.blink
+
+@charset "utf-8";
+
+:root { --immersive-translate-theme-underline-borderColor: #72ece9; --immer=
+sive-translate-theme-nativeUnderline-borderColor: #72ece9; --immersive-tran=
+slate-theme-nativeDashed-borderColor: #72ece9; --immersive-translate-theme-=
+nativeDotted-borderColor: #72ece9; --immersive-translate-theme-highlight-ba=
+ckgroundColor: #ffff00; --immersive-translate-theme-dashed-borderColor: #59=
+c1bd; --immersive-translate-theme-blockquote-borderColor: #cc3355; --immers=
+ive-translate-theme-thinDashed-borderColor: #ff374f; --immersive-translate-=
+theme-dashedBorder-borderColor: #94a3b8; --immersive-translate-theme-dashed=
+Border-borderRadius: 0; --immersive-translate-theme-solidBorder-borderColor=
+: #94a3b8; --immersive-translate-theme-solidBorder-borderRadius: 0; --immer=
+sive-translate-theme-dotted-borderColor: #94a3b8; --immersive-translate-the=
+me-wavy-borderColor: #72ece9; --immersive-translate-theme-dividingLine-bord=
+erColor: #94a3b8; --immersive-translate-theme-grey-textColor: #2f4f4f; --im=
+mersive-translate-theme-marker-backgroundColor: #fbda41; --immersive-transl=
+ate-theme-marker-backgroundColor-rgb: 251, 218, 65; --immersive-translate-t=
+heme-marker2-backgroundColor: #ffff00; --immersive-translate-theme-backgrou=
+nd-backgroundColor: #dbafaf; --immersive-translate-theme-background-backgro=
+undColor-rgb: 219, 175, 175; --immersive-translate-theme-background-backgro=
+undOpacity: 12; --immersive-translate-theme-opacity-opacity: 10; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-pre-whitespace=
+ { white-space: pre-wrap !important; }
+
+[imt-state=3D"dual"] .immersive-translate-pdf-target-container { position: =
+absolute; background-color: rgb(255, 255, 255); font-family: -apple-system,=
+ BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, sans-serif; top: 0px; w=
+idth: 600px; height: 100%; z-index: 2; line-height: 1.3; font-size: 16px; }
+
+[imt-state=3D"dual"] .immersive-translate-target-wrapper[dir=3D"rtl"] { tex=
+t-align: right; }
+
+[imt-state=3D"dual"] .immersive-translate-pdf-target-container .immersive-t=
+ranslate-target-wrapper { color: rgb(0, 0, 0); white-space: normal; positio=
+n: absolute; }
+
+[imt-state=3D"dual"] .immersive-translate-pdf-target-container .immersive-t=
+ranslate-target-wrapper font { color: inherit; white-space: inherit; positi=
+on: unset; }
+
+[imt-state=3D"translation"] .immersive-translate-target-wrapper > br { disp=
+lay: none; }
+
+[imt-state=3D"translation"] .immersive-translate-target-translation-block-w=
+rapper { margin: 0px !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-block-wrapper =
+{ display: inline-block; margin: 8px 0px !important; }
+
+[imt-trans-position=3D"before"] .immersive-translate-target-translation-blo=
+ck-wrapper { display: block; }
+
+[imt-trans-position=3D"before"] .immersive-translate-target-translation-blo=
+ck-wrapper { margin-top: 0px !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-pdf-block-wrap=
+per { display: inline-block; margin: 0px !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-grey-inn=
+er { color: var(--immersive-translate-theme-grey-textColor); }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-underlin=
+e-inner { border-bottom: 1px solid
+    var(--immersive-translate-theme-underline-borderColor) !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-nativeUn=
+derline-inner { text-decoration-line: underline !important; text-decoration=
+-thickness: initial !important; text-decoration-style: initial !important; =
+text-decoration-color: var(
+    --immersive-translate-theme-nativeUnderline-borderColor
+  ) !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-block-wrapper-=
+theme-dashedBorder { padding: 6px; margin-top: 2px; display: inline-block; =
+border: 1px dashed var(--immersive-translate-theme-dashedBorder-borderColor=
+) !important; border-radius: var(
+    --immersive-translate-theme-dashedBorder-borderRadius
+  ) !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-inline-wrapper=
+-theme-dashedBorder { padding: 2px; border: 1px dashed var(--immersive-tran=
+slate-theme-dashedBorder-borderColor) !important; border-radius: var(
+    --immersive-translate-theme-dashedBorder-borderRadius
+  ) !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-block-wrapper-=
+theme-solidBorder { padding: 6px; margin-top: 2px; display: inline-block; b=
+order: 1px solid var(--immersive-translate-theme-solidBorder-borderColor) !=
+important; border-radius: var(
+    --immersive-translate-theme-solidBorder-borderRadius
+  ) !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-inline-wrapper=
+-theme-solidBorder { padding: 2px; border: 1px solid var(--immersive-transl=
+ate-theme-solidBorder-borderColor) !important; border-radius: var(
+    --immersive-translate-theme-solidBorder-borderRadius
+  ) !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-nativeDa=
+shed-inner { text-decoration-line: underline !important; text-decoration-th=
+ickness: initial !important; text-decoration-color: var(
+    --immersive-translate-theme-nativeDashed-borderColor
+  ) !important; text-decoration-style: dashed !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-thinDash=
+ed-inner { border-bottom: 1px dashed
+    var(--immersive-translate-theme-thinDashed-borderColor) !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-dotted-i=
+nner { background-image: linear-gradient(
+    to right,
+    var(--immersive-translate-theme-dotted-borderColor) 30%,
+    rgba(255, 255, 255, 0) 0%
+  ); background-position: center bottom; background-size: 5px 1px; backgrou=
+nd-repeat: repeat-x; padding-bottom: 3px; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-nativeDo=
+tted-inner { text-decoration-line: underline !important; text-decoration-th=
+ickness: initial !important; text-decoration-color: var(
+    --immersive-translate-theme-nativeDotted-borderColor
+  ) !important; text-decoration-style: dotted !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-wavy-inn=
+er { text-decoration-line: underline !important; text-decoration-thickness:=
+ initial !important; text-decoration-color: var(
+    --immersive-translate-theme-wavy-borderColor
+  ) !important; text-decoration-style: wavy !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-dashed-i=
+nner { background-image: ; background-position-x: ; background-position-y: =
+; background-repeat: ; background-attachment: ; background-origin: ; backgr=
+ound-clip: ; background-color: ; background-size: 8px 2px; padding-bottom: =
+2px; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-block-wrapper-=
+theme-dividingLine::before { content: ""; display: block; max-width: 80px; =
+width: 10%; border-top: 1px dashed
+    var(--immersive-translate-theme-dividingLine-borderColor); padding-top:=
+ 8px; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-inline-wrapper=
+-theme-dividingLine::before { content: ""; border-left: 1px dashed
+    var(--immersive-translate-theme-dividingLine-borderColor); max-height: =
+16px; height: 16px; padding-left: 8px; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-highligh=
+t-inner { background: var(--immersive-translate-theme-highlight-backgroundC=
+olor); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-block-wrapper-=
+theme-marker { line-height: 1.5em; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-marker2-=
+inner { font-weight: bold; text-shadow: 10px 0px 3px
+      var(--immersive-translate-theme-marker2-backgroundColor),
+    16px 3px 9px var(--immersive-translate-theme-marker2-backgroundColor),
+    2px 0px 6px var(--immersive-translate-theme-marker2-backgroundColor),
+    -12px 0px 12px var(--immersive-translate-theme-marker2-backgroundColor)=
+ !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-marker-i=
+nner { background: linear-gradient(
+    to right,
+    rgba(var(--immersive-translate-theme-marker-backgroundColor-rgb), 0.1),
+    rgba(var(--immersive-translate-theme-marker-backgroundColor-rgb), 0.9) =
+3%,
+    rgba(var(--immersive-translate-theme-marker-backgroundColor-rgb), 0.9) =
+35%,
+    rgba(var(--immersive-translate-theme-marker-backgroundColor-rgb), 0.9) =
+70%,
+    rgba(var(--immersive-translate-theme-marker-backgroundColor-rgb), 0.8) =
+95%,
+    rgba(var(--immersive-translate-theme-marker-backgroundColor-rgb), 0.3)
+  ); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-weakenin=
+g { opacity: 0.618 !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-italic {=
+ font-style: italic !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-bold { f=
+ont-weight: bold !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-block-wrapper-=
+theme-paper { margin: 8px 0px; box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;=
+ padding: 16px 32px; display: inline-block; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-block-wrapper-=
+theme-blockquote { margin-top: 4px; margin-bottom: 4px; padding-top: 4px; p=
+adding-bottom: 4px; display: inline-block; border-left: 4px solid var(--imm=
+ersive-translate-theme-blockquote-borderColor) !important; padding-left: 12=
+px !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-mask-inn=
+er { border-radius: 10px; display: inline-block; filter: blur(5px) !importa=
+nt; transition: filter 0.3s !important; }
+
+[data-immersive-translate-root-translation-theme=3D"none"] .immersive-trans=
+late-target-translation-theme-mask-inner { filter: none !important; }
+
+[data-immersive-translate-root-translation-theme=3D"mask"] .immersive-trans=
+late-target-inner { border-radius: 10px; display: inline-block; filter: blu=
+r(5px) !important; transition: filter 0.3s !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-opacity-=
+inner { border-radius: 10px; display: inline-block; filter: opacity(
+    calc(var(--immersive-translate-theme-opacity-opacity) * 1%)
+  ) !important; transition: filter 0.3s !important; }
+
+[data-immersive-translate-root-translation-theme=3D"none"] .immersive-trans=
+late-target-translation-theme-opacity-inner { filter: none !important; }
+
+[data-immersive-translate-root-translation-theme=3D"opacity"] .immersive-tr=
+anslate-target-inner, [imt-state=3D"dual"] .immersive-translate-target-tran=
+slation-theme-opacity-inner:hover { border-radius: 10px; display: inline-bl=
+ock; filter: opacity(
+    calc(var(--immersive-translate-theme-opacity-opacity) * 1%)
+  ) !important; transition: filter 0.3s !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-opacity-=
+inner:hover { filter: none !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-mask-inn=
+er:hover { filter: none !important; }
+
+[data-immersive-translate-root-translation-theme=3D"opacity"] .immersive-tr=
+anslate-target-inner:hover { filter: none !important; }
+
+[data-immersive-translate-root-translation-theme=3D"mask"] .immersive-trans=
+late-target-inner:hover { filter: none !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-block-wrapper-=
+theme-background { margin: 8px 0px; background: rgba(
+    var(--immersive-translate-theme-background-backgroundColor-rgb),
+    calc(var(--immersive-translate-theme-background-backgroundOpacity) * 1%=
+)
+  ); border-radius: 4px; padding: 12px; display: inline-block; box-shadow: =
+unset !important; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-theme-backgrou=
+nd-inner { background: rgba(
+    var(--immersive-translate-theme-background-backgroundColor-rgb),
+    calc(var(--immersive-translate-theme-background-backgroundOpacity) * 1%=
+)
+  ); padding-left: 6px; padding-right: 6px; box-decoration-break: clone; -w=
+ebkit-box-decoration-break: clone; }
+
+[imt-state=3D"dual"] .immersive-translate-target-translation-block-wrapper =
+.immersive-translate-target-translation-theme-background-inner { background=
+: unset; padding-left: unset; padding-right: unset; }
+
+.immersive-translate-target-translation-vertical-block-wrapper { margin: 0p=
+x 8px !important; }
+
+.immersive-translate-text { font-size: 15px !important; }
+
+.immersive-translate-error-toast { position: fixed; top: 5%; z-index: 99999=
+999; left: 0px; right: 0px; margin: auto; max-width: 300px; padding: 16px; =
+border-radius: 12px; background-color: rgba(0, 0, 0, 0.8); display: flex; f=
+lex-direction: row; justify-content: space-between; }
+
+@media (min-width: 750px) {
+  .immersive-translate-error-toast { max-width: 400px; }
+}
+
+.immersive-translate-clickable-button { cursor: pointer; }
+
+.immersive-translate-help-button { cursor: pointer; }
+
+.immersive-translate-loading-text::before { content: "..."; }
+
+@media only screen and (prefers-color-scheme: dark) {
+  .immersive-translate-loading { border-width: 2px !important; border-style=
+: solid !important; border-color: rgb(255, 255, 255) rgba(255, 255, 255, 0.=
+25) rgba(255, 255, 255, 0.25) !important; border-image: initial !important;=
+ }
+}
+
+.immersive-translate-error-wrapper { position: relative; display: inline-fl=
+ex; padding: 6px; margin: 0px 12px; white-space: nowrap; font-size: 0.9em; =
+}
+
+[lang=3D"zh-CN"] .immersive-translate-error-wrapper { font-size: 0.75em; }
+
+[lang=3D"zh-TW"] .immersive-translate-error-wrapper { font-size: 0.75em; }
+
+.immersive-translate-tooltip { position: relative; display: inline-flex; }
+
+.immersive-translate-tooltip-content { position: absolute; z-index: 2147483=
+647; left: 50%; bottom: 0px; transform: translate(-50%, 110%); line-height:=
+ 1; width: max-content; max-width: 250px; overflow-wrap: break-word; white-=
+space: pre-line; padding: 10px; border-radius: 10px; background: rgba(0, 0,=
+ 0, 0.8); color: rgb(255, 255, 255); text-align: center; font-size: 14px; d=
+isplay: none; }
+
+.immersive-translate-tooltip:hover .immersive-translate-tooltip-content { d=
+isplay: inline-block; }
+
+.immersive-translate-tooltip:hover + .immersive-translate-tooltip-content {=
+ display: inline-block; }
+
+.immersive-translate-tooltip-content-table { left: unset !important; bottom=
+: unset !important; transform: translate(-10%, 50%) !important; }
+
+.immersive-translate-tooltip:hover::before { display: inline-block; }
+
+.immersive-translate-loading-spinner { vertical-align: middle !important; w=
+idth: 10px !important; height: 10px !important; display: inline-block !impo=
+rtant; margin: 0px 4px !important; border-width: 2px !important; border-sty=
+le: solid !important; border-color: rgba(0, 0, 0, 0.376) rgba(221, 244, 255=
+, 0.6) rgba(221, 244, 255, 0.6) rgba(0, 0, 0, 0.376) !important; border-ima=
+ge: initial !important; border-radius: 50% !important; padding: 0px !import=
+ant; animation: 0.6s linear 0s infinite normal none running immersive-trans=
+late-loading-animation !important; }
+
+@-webkit-keyframes immersive-translate-loading-animation {=20
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(359deg); }
+}
+
+@keyframes immersive-translate-loading-animation {=20
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(359deg); }
+}
+
+.imt-image-status { background-color: rgba(0, 0, 0, 0.5); display: flex; fl=
+ex-direction: column; align-items: center; justify-content: center; color: =
+var(--bg-2, #fff); font-size: 14px; }
+------MultipartBoundary--05GFEk401LuvpJupVn9TqPANaqRvuJCmGyqZG4InH7----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-da201f8b-3c8e-487b-971e-5dac725222db@mhtml.blink
+
+@charset "utf-8";
+
+.immersive-translate-input { position: absolute; inset: 0px; z-index: 21474=
+83647; display: flex; justify-content: center; align-items: center; }
+
+.immersive-translate-attach-loading::after { content: " "; --loading-color:=
+ #f78fb6; width: 6px; height: 6px; border-radius: 50%; display: block; marg=
+in: 12px auto; color: white; box-sizing: border-box; animation: 1.5s linear=
+ 0s infinite normal none running immersiveTranslateShadowRolling; position:=
+ absolute; top: 50%; left: 50%; transform: translate(-2000%, -50%); z-index=
+: 100; }
+
+.immersive-translate-loading-spinner { vertical-align: middle !important; w=
+idth: 10px !important; height: 10px !important; display: inline-block !impo=
+rtant; margin: 0px 4px !important; border-width: 2px !important; border-sty=
+le: solid !important; border-color: rgba(0, 0, 0, 0.376) rgba(221, 244, 255=
+, 0.6) rgba(221, 244, 255, 0.6) rgba(0, 0, 0, 0.376) !important; border-ima=
+ge: initial !important; border-radius: 50% !important; padding: 0px !import=
+ant; animation: 0.6s linear 0s infinite normal none running immersive-trans=
+late-loading-animation !important; }
+
+@-webkit-keyframes immersive-translate-loading-animation {=20
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(359deg); }
+}
+
+@keyframes immersive-translate-loading-animation {=20
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(359deg); }
+}
+
+.immersive-translate-input-loading { --loading-color: #f78fb6; width: 6px; =
+height: 6px; border-radius: 50%; display: block; margin: 12px auto; positio=
+n: relative; color: white; left: -100px; box-sizing: border-box; animation:=
+ 1.5s linear 0s infinite normal none running immersiveTranslateShadowRollin=
+g; }
+
+@keyframes immersiveTranslateShadowRolling {=20
+  0% { box-shadow: rgba(255, 255, 255, 0) 0px 0px, rgba(255, 255, 255, 0) 0=
+px 0px, rgba(255, 255, 255, 0) 0px 0px, rgba(255, 255, 255, 0) 0px 0px; }
+  12% { box-shadow: 100px 0 var(--loading-color), 0px 0 rgba(255, 255, 255,=
+ 0),
+      0px 0 rgba(255, 255, 255, 0), 0px 0 rgba(255, 255, 255, 0); }
+  25% { box-shadow: 110px 0 var(--loading-color), 100px 0 var(--loading-col=
+or),
+      0px 0 rgba(255, 255, 255, 0), 0px 0 rgba(255, 255, 255, 0); }
+  36% { box-shadow: 120px 0 var(--loading-color), 110px 0 var(--loading-col=
+or),
+      100px 0 var(--loading-color), 0px 0 rgba(255, 255, 255, 0); }
+  50% { box-shadow: 130px 0 var(--loading-color), 120px 0 var(--loading-col=
+or),
+      110px 0 var(--loading-color), 100px 0 var(--loading-color); }
+  62% { box-shadow: 200px 0 rgba(255, 255, 255, 0), 130px 0 var(--loading-c=
+olor),
+      120px 0 var(--loading-color), 110px 0 var(--loading-color); }
+  75% { box-shadow: 200px 0 rgba(255, 255, 255, 0), 200px 0 rgba(255, 255, =
+255, 0),
+      130px 0 var(--loading-color), 120px 0 var(--loading-color); }
+  87% { box-shadow: 200px 0 rgba(255, 255, 255, 0), 200px 0 rgba(255, 255, =
+255, 0),
+      200px 0 rgba(255, 255, 255, 0), 130px 0 var(--loading-color); }
+  100% { box-shadow: rgba(255, 255, 255, 0) 200px 0px, rgba(255, 255, 255, =
+0) 200px 0px, rgba(255, 255, 255, 0) 200px 0px, rgba(255, 255, 255, 0) 200p=
+x 0px; }
+}
+
+.immersive-translate-modal { position: fixed; z-index: 2147483647; left: 0p=
+x; top: 0px; width: 100%; height: 100%; overflow: auto; background-color: r=
+gba(0, 0, 0, 0.4); font-size: 15px; }
+
+.immersive-translate-modal-content { background-color: rgb(254, 254, 254); =
+margin: 10% auto; padding: 40px 24px 24px; border-radius: 12px; width: 350p=
+x; font-family: system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, Canta=
+rell, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Sego=
+e UI Symbol", "Noto Color Emoji"; position: relative; }
+
+@media screen and (max-width: 768px) {
+  .immersive-translate-modal-content { margin: 25% auto !important; }
+}
+
+@media screen and (max-width: 480px) {
+  .immersive-translate-modal-content { width: 80vw !important; margin: 20vh=
+ auto !important; padding: 20px 12px 12px !important; }
+  .immersive-translate-modal-title { font-size: 14px !important; }
+  .immersive-translate-modal-body { font-size: 13px !important; max-height:=
+ 60vh !important; }
+  .immersive-translate-btn { font-size: 13px !important; padding: 8px 16px =
+!important; margin: 0px 4px !important; }
+  .immersive-translate-modal-footer { gap: 6px !important; margin-top: 16px=
+ !important; }
+}
+
+.immersive-translate-modal .immersive-translate-modal-content-in-input { ma=
+x-width: 500px; }
+
+.immersive-translate-modal-content-in-input .immersive-translate-modal-body=
+ { text-align: left; max-height: unset; }
+
+.immersive-translate-modal-title { text-align: center; font-size: 16px; fon=
+t-weight: 700; color: rgb(51, 51, 51); }
+
+.immersive-translate-modal-body { text-align: center; font-size: 14px; font=
+-weight: 400; color: rgb(51, 51, 51); margin-top: 24px; }
+
+@media screen and (max-width: 768px) {
+  .immersive-translate-modal-body { max-height: 250px; overflow-y: auto; }
+}
+
+.immersive-translate-close { color: rgb(102, 102, 102); position: absolute;=
+ right: 16px; top: 16px; font-size: 20px; font-weight: bold; }
+
+.immersive-translate-close:hover, .immersive-translate-close:focus { text-d=
+ecoration: none; cursor: pointer; }
+
+.immersive-translate-modal-footer { display: flex; justify-content: center;=
+ flex-wrap: wrap; margin-top: 24px; }
+
+.immersive-translate-btn { width: fit-content; color: rgb(255, 255, 255); b=
+ackground-color: rgb(234, 76, 137); border: none; font-size: 14px; margin: =
+0px 8px; padding: 9px 30px; border-radius: 5px; display: flex; align-items:=
+ center; justify-content: center; cursor: pointer; transition: background-c=
+olor 0.3s; }
+
+.immersive-translate-btn-container { display: flex; flex-direction: column;=
+ align-items: center; justify-content: center; gap: 8px; }
+
+.immersive-translate-btn:hover { background-color: rgb(240, 130, 172); }
+
+.immersive-translate-btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.immersive-translate-btn:disabled:hover { background-color: rgb(234, 76, 13=
+7); }
+
+.immersive-translate-link-btn { background-color: transparent; color: rgb(2=
+34, 76, 137); border: none; cursor: pointer; height: 30px; line-height: 30p=
+x; }
+
+.immersive-translate-cancel-btn { background-color: rgb(89, 107, 120); }
+
+.immersive-translate-cancel-btn:hover { background-color: rgb(65, 84, 98); =
+}
+
+.immersive-translate-action-btn { background-color: transparent; color: rgb=
+(234, 76, 137); border: 1px solid rgb(234, 76, 137); }
+
+.immersive-translate-btn svg { margin-right: 5px; }
+
+.immersive-translate-link { cursor: pointer; user-select: none; -webkit-use=
+r-drag: none; text-decoration: none; color: rgb(234, 76, 137); -webkit-tap-=
+highlight-color: rgba(0, 0, 0, 0.1); }
+
+.immersive-translate-primary-link { cursor: pointer; user-select: none; -we=
+bkit-user-drag: none; text-decoration: none; color: rgb(234, 76, 137); -web=
+kit-tap-highlight-color: rgba(0, 0, 0, 0.1); }
+
+.immersive-translate-modal input[type=3D"radio"] { margin: 0px 6px; cursor:=
+ pointer; }
+
+.immersive-translate-modal label { cursor: pointer; }
+
+.immersive-translate-close-action { position: absolute; top: 2px; right: 0p=
+x; cursor: pointer; }
+
+.imt-image-status { background-color: rgba(0, 0, 0, 0.5) !important; displa=
+y: flex !important; flex-direction: column !important; align-items: center =
+!important; justify-content: center !important; border-radius: 16px !import=
+ant; }
+
+.imt-image-status img, .imt-image-status svg, .imt-img-loading { width: 28p=
+x !important; height: 28px !important; margin: 0px 0px 8px !important; min-=
+height: 28px !important; min-width: 28px !important; position: relative !im=
+portant; }
+
+.imt-img-loading { background-image: url("data:image/png;base64,iVBORw0KGgo=
+AAAANSUhEUgAAADgAAAA4CAMAAACfWMssAAAAtFBMVEUAAAD///////////////////////////=
+///////////////////////////////////////////////////////////////////////////=
+///////////////////////////////////////////////////////////////////////////=
+///////////////////////////////////////////////////////////oK74hAAAAPHRSTlM=
+ABBMIDyQXHwyBfFdDMSw+OjXCb+5RG51IvV/k0rOqlGRM6KKMhdvNyZBz9MaupmxpWyj437iYd/=
+yJVNZeuUC7AAACt0lEQVRIx53T2XKiUBCA4QYOiyCbiAsuuGBcYtxiYtT3f6/pbqoYHVFO5r+ii=
+vpo6DpAWYpqeoFfr9f90DsYAuRSWkFnPO50OgR9PwiCUFcl2GEcx+N/YBh6pvKaefHlUgZd1zVe=
+0NbYcQjGBfzrPE8Xz8aF+71D8gG6DHFPpc4a7xFiCDuhaWgKgGIJQ3d5IMGDrpS4S5KgpIm+en9=
+f6PlAhKby4JwEIxlYJV9h5k5nee9GoxHJ2IDSNB0dwdad1NAxDJ/uXDHYmebdk4PdbkS58CIVHd=
+YSUHTYYRWOJblWSyu2lmy3KNFVJNBhxcuGW4YBVCbYGRZwIooipHsNqjM4FbgOQqQqSKQQU9V8x=
+mi1QlgHqQQ6DDBvRUVCDirs+EzGDGOQTCATgtYTnbCVLgsVgRE0T1QE0qHCFAht2z6dLvJQs3Lo=
+2FQoDxWNUiBhaP4eRgwNkI+dAjVOA/kUrIDwf3CG8NfNOE0eiFotSuo+rBiq8tD9oY4Qzc6YJw9=
+9hl1wzpQvD7ef2M8QgnOGJfJw+EltQc+oX2yn907QB22WZcvlUpd143dqQu+8pCJZuGE4xCuPXJ=
+qqcs5sNpsI93Rmzym1k4Npk+oD1SH3/a3LOK/JpUBpWfqNySxWzCfNCUITuDG5dtuphrUJ1myeI=
+E9bIsPiKrfqTai5WZxbhtNphYx6GEIHihyGFTI69lje/rxajdh0s0msZ0zYxyPLhYCb1CyHm9Qs=
+d2H37Y3lugVwL9kNh8Ot8cha6fUNQ8nuXi5z9/ExsAO4zQrb/ev1yrCB7lGyQzgYDGuxq1toDN/=
+JGvN+HyWNHKB7zEoK+PX11e12G431erGYzwmytAWU56fkMHY5JJnDRR2eZji3AwtIcrEV8Cojat=
+/BdQ7XOwGV1e1hDjGGjXbdArm8uJZtCH5MbcctVX8A1WpqumJHwckAAAAASUVORK5CYII=3D");=
+ background-size: 28px 28px; animation: 1s linear 0s infinite normal none r=
+unning image-loading-rotate !important; }
+
+.imt-image-status span { color: var(--bg-2, #fff) !important; font-size: 14=
+px !important; line-height: 14px !important; font-weight: 500 !important; f=
+ont-family: "PingFang SC", Arial, sans-serif !important; }
+
+.imt-primary-button { display: flex; padding: 12px 80px; justify-content: c=
+enter; align-items: center; gap: 8px; border-radius: 8px; background: rgb(2=
+34, 76, 137); color: rgb(255, 255, 255); font-size: 16px; font-style: norma=
+l; font-weight: 700; line-height: 24px; border: none; cursor: pointer; }
+
+.imt-retry-text { color: rgb(153, 153, 153); text-align: center; font-size:=
+ 14px; font-style: normal; font-weight: 400; line-height: 21px; cursor: poi=
+nter; }
+
+.imt-action-container { display: flex; flex-direction: column; gap: 12px; }
+
+.imt-modal-content-text { text-align: left; color: rgb(51, 51, 51); font-si=
+ze: 16px; font-weight: 400; line-height: 24px; }
+
+@keyframes image-loading-rotate {=20
+  0% { transform: rotate(360deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.imt-linear-gradient-text { background: linear-gradient(90deg, rgb(0, 166, =
+255) 0%, rgb(195, 105, 255) 52.4%, rgb(255, 69, 144) 100%) text; -webkit-te=
+xt-fill-color: transparent; }
+
+.imt-flex-center { display: flex; align-items: center; justify-content: cen=
+ter; }
+
+.imt-linear-black-btn { border-radius: 50px; background: linear-gradient(66=
+deg, rgb(34, 34, 34) 19%, rgb(105, 105, 105) 94.25%); height: 48px; width: =
+100%; color: rgb(255, 255, 255); font-size: 16px; font-weight: 700; display=
+: flex; align-items: center; cursor: pointer; justify-content: center; }
+------MultipartBoundary--05GFEk401LuvpJupVn9TqPANaqRvuJCmGyqZG4InH7----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-12d2d424-d1ce-4a11-890e-d1b70cef8e6e@mhtml.blink
+
+@charset "utf-8";
+
+.global-toast { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",=
+ Roboto, Helvetica, Arial, sans-serif; }
+
+.global-toast.visible { opacity: 1 !important; transform: translateY(0px) !=
+important; }
+------MultipartBoundary--05GFEk401LuvpJupVn9TqPANaqRvuJCmGyqZG4InH7----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-f6aa6a8a-1270-4529-aed3-96ca2249bdd6@mhtml.blink
+
+@charset "utf-8";
+
+@-webkit-keyframes xm-upbit {=20
+  0% { transform: translate3d(0px, 30px, 0px); opacity: 0.3; }
+  100% { transform: translate3d(0px, 0px, 0px); opacity: 1; }
+}
+
+@keyframes xm-upbit {=20
+  0% { transform: translate3d(0px, 30px, 0px); opacity: 0.3; }
+  100% { transform: translate3d(0px, 0px, 0px); opacity: 1; }
+}
+
+@-webkit-keyframes loader {=20
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes loader {=20
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+xm-select { background-color: rgb(255, 255, 255); position: relative; borde=
+r: 1px solid rgb(230, 230, 230); border-radius: 2px; display: block; width:=
+ 100%; cursor: pointer; outline: none; }
+
+xm-select * { margin: 0px; padding: 0px; box-sizing: border-box; font-size:=
+ 14px; font-weight: 400; text-overflow: ellipsis; user-select: none; }
+
+xm-select:hover, xm-select:focus { border-color: rgb(192, 196, 204); }
+
+xm-select > .xm-tips { color: rgb(153, 153, 153); padding: 0px 10px; positi=
+on: absolute; display: flex; height: 100%; align-items: center; }
+
+xm-select > .xm-icon { display: inline-block; overflow: hidden; position: a=
+bsolute; width: 0px; height: 0px; right: 10px; top: 50%; margin-top: -3px; =
+cursor: pointer; border-width: 6px; border-style: solid dashed dashed; bord=
+er-color: rgb(194, 194, 194) transparent transparent; border-image: initial=
+; transition: 0.3s; }
+
+xm-select > .xm-icon-expand { margin-top: -9px; transform: rotate(180deg); =
+}
+
+xm-select > .xm-label.single-row { position: absolute; inset: 0px 30px 0px =
+0px; overflow: auto hidden; }
+
+xm-select > .xm-label.single-row .scroll { overflow-y: hidden; }
+
+xm-select > .xm-label.single-row .label-content { flex-wrap: nowrap; white-=
+space: nowrap; }
+
+xm-select > .xm-label.auto-row .label-content { flex-wrap: wrap; padding-ri=
+ght: 30px !important; }
+
+xm-select > .xm-label.auto-row .xm-label-block > span { white-space: unset;=
+ height: 100%; }
+
+xm-select > .xm-label .scroll .label-content { display: flex; padding: 3px =
+10px; }
+
+xm-select > .xm-label .xm-label-block { display: flex; position: relative; =
+padding: 0px 5px; margin: 2px 5px 2px 0px; border-radius: 3px; align-items:=
+ baseline; color: rgb(255, 255, 255); }
+
+xm-select > .xm-label .xm-label-block > span { display: flex; color: rgb(25=
+5, 255, 255); white-space: nowrap; }
+
+xm-select > .xm-label .xm-label-block > i { color: rgb(255, 255, 255); marg=
+in-left: 8px; font-size: 12px; cursor: pointer; display: flex; }
+
+xm-select > .xm-label .xm-label-block.disabled { background-color: rgb(194,=
+ 194, 194) !important; cursor: no-drop !important; }
+
+xm-select > .xm-label .xm-label-block.disabled > i { cursor: no-drop !impor=
+tant; }
+
+xm-select > .xm-body { position: absolute; left: 0px; top: 42px; padding: 5=
+px 0px; z-index: 999; width: 100%; min-width: fit-content; border: 1px soli=
+d rgb(230, 230, 230); background-color: rgb(255, 255, 255); border-radius: =
+2px; box-shadow: rgba(0, 0, 0, 0.12) 0px 2px 4px; animation-name: xm-upbit;=
+ animation-duration: 0.3s; animation-fill-mode: both; }
+
+xm-select > .xm-body .scroll-body { overflow: hidden auto; }
+
+xm-select > .xm-body .scroll-body::-webkit-scrollbar { width: 8px; }
+
+xm-select > .xm-body .scroll-body::-webkit-scrollbar-track { border-radius:=
+ 2em; background-color: rgb(255, 255, 255); }
+
+xm-select > .xm-body .scroll-body::-webkit-scrollbar-thumb { border-radius:=
+ 2em; background-color: rgb(194, 194, 194); }
+
+xm-select > .xm-body.up { top: auto; bottom: 42px; }
+
+xm-select > .xm-body.relative { position: relative; top: 0px; box-shadow: n=
+one; border: none; animation-name: none; min-width: 100%; display: block !i=
+mportant; }
+
+xm-select > .xm-body .xm-group { cursor: default; }
+
+xm-select > .xm-body .xm-group-item { display: inline-block; cursor: pointe=
+r; padding: 0px 10px; color: rgb(153, 153, 153); font-size: 12px; }
+
+xm-select > .xm-body .xm-option { display: flex; align-items: center; posit=
+ion: relative; padding: 0px 10px; cursor: pointer; }
+
+xm-select > .xm-body .xm-option-icon { color: transparent; display: flex; b=
+order: 1px solid rgb(230, 230, 230); border-radius: 3px; justify-content: c=
+enter; align-items: center; }
+
+xm-select > .xm-body .xm-option-icon.xm-custom-icon { color: unset; border:=
+ unset; }
+
+xm-select > .xm-body .xm-option-icon-hidden { margin-right: -10px; }
+
+xm-select > .xm-body .xm-option-icon.xm-icon-danx { border-radius: 100%; }
+
+xm-select > .xm-body .xm-option-content { display: flex; position: relative=
+; padding-left: 15px; overflow: hidden; white-space: nowrap; text-overflow:=
+ ellipsis; width: calc(100% - 20px); }
+
+xm-select > .xm-body .xm-option.hide-icon .xm-option-content { padding-left=
+: 0px; }
+
+xm-select > .xm-body .xm-option.selected.hide-icon .xm-option-content { col=
+or: rgb(255, 255, 255) !important; }
+
+xm-select > .xm-body .xm-option .loader { width: 0.8em; height: 0.8em; marg=
+in-right: 6px; color: rgb(194, 194, 194); }
+
+xm-select > .xm-body .xm-select-empty { text-align: center; color: rgb(153,=
+ 153, 153); }
+
+xm-select > .xm-body .disabled { cursor: no-drop; }
+
+xm-select > .xm-body .disabled:hover { background-color: rgb(255, 255, 255)=
+; }
+
+xm-select > .xm-body .disabled .xm-option-icon { border-color: rgb(194, 194=
+, 194) !important; }
+
+xm-select > .xm-body .disabled .xm-option-content { color: rgb(194, 194, 19=
+4) !important; }
+
+xm-select > .xm-body .disabled.selected > .xm-option-icon { color: rgb(194,=
+ 194, 194) !important; }
+
+xm-select > .xm-body .xm-search { position: relative; padding: 0px 10px; ma=
+rgin-bottom: 5px; cursor: pointer; background-color: rgb(255, 255, 255) !im=
+portant; }
+
+xm-select > .xm-body .xm-search > i { position: absolute; }
+
+xm-select > .xm-body .xm-search-input { border-top: none; border-right: non=
+e; border-left: none; border-image: initial; border-bottom: 1px solid rgb(2=
+30, 230, 230); padding-left: 27px; cursor: text; }
+
+xm-select > .xm-body .xm-paging { padding: 0px 10px; display: flex; margin-=
+top: 5px; }
+
+xm-select > .xm-body .xm-paging > span:first-child { border-radius: 2px 0px=
+ 0px 2px; }
+
+xm-select > .xm-body .xm-paging > span:last-child { border-radius: 0px 2px =
+2px 0px; }
+
+xm-select > .xm-body .xm-paging > span { display: flex; flex: 1 1 auto; jus=
+tify-content: center; vertical-align: middle; margin: 0px -1px 0px 0px; bac=
+kground-color: rgb(255, 255, 255); color: rgb(51, 51, 51); font-size: 12px;=
+ border: 1px solid rgb(226, 226, 226); flex-wrap: nowrap; width: 100%; over=
+flow: hidden; min-width: 50px; }
+
+xm-select > .xm-body .xm-toolbar { padding: 0px 10px; display: flex; margin=
+: -3px 0px; cursor: default; }
+
+xm-select > .xm-body .xm-toolbar .toolbar-tag { cursor: pointer; display: f=
+lex; margin-right: 20px; align-items: baseline; }
+
+xm-select > .xm-body .xm-toolbar .toolbar-tag:hover { opacity: 0.8; }
+
+xm-select > .xm-body .xm-toolbar .toolbar-tag:active { opacity: 1; }
+
+xm-select > .xm-body .xm-toolbar .toolbar-tag > i { margin-right: 2px; font=
+-size: 14px; }
+
+xm-select > .xm-body .xm-toolbar .toolbar-tag:last-child { margin-right: 0p=
+x; }
+
+xm-select > .xm-body .xm-body-custom { line-height: initial; cursor: defaul=
+t; }
+
+xm-select > .xm-body .xm-body-custom * { box-sizing: initial; }
+
+xm-select > .xm-body .xm-tree { position: relative; }
+
+xm-select > .xm-body .xm-tree-icon { display: inline-block; margin-right: 3=
+px; cursor: pointer; border-width: 6px; border-style: dashed dashed dashed =
+solid; border-color: transparent transparent transparent rgb(194, 194, 194)=
+; border-image: initial; transition: 0.3s; z-index: 2; visibility: hidden; =
+}
+
+xm-select > .xm-body .xm-tree-icon.expand { margin-top: 3px; margin-right: =
+5px; margin-left: -2px; transform: rotate(90deg); }
+
+xm-select > .xm-body .xm-tree-icon.xm-visible { visibility: visible; }
+
+xm-select > .xm-body .xm-tree .left-line { position: absolute; left: 13px; =
+width: 0px; z-index: 1; border-left: 1px dotted rgb(192, 196, 204) !importa=
+nt; }
+
+xm-select > .xm-body .xm-tree .top-line { position: absolute; left: 13px; h=
+eight: 0px; z-index: 1; border-top: 1px dotted rgb(192, 196, 204) !importan=
+t; }
+
+xm-select > .xm-body .xm-tree .xm-tree-icon + .top-line { margin-left: 1px;=
+ }
+
+xm-select > .xm-body .scroll-body > .xm-tree > .xm-option > .top-line, xm-s=
+elect > .xm-body .scroll-body > .xm-option > .top-line { width: 0px !import=
+ant; }
+
+xm-select > .xm-body .xm-cascader-box { position: absolute; inset: 0px; pad=
+ding: 5px 0px; border: 1px solid rgb(230, 230, 230); background-color: rgb(=
+255, 255, 255); border-radius: 2px; box-shadow: rgba(0, 0, 0, 0.12) 0px 2px=
+ 4px; margin: -1px; }
+
+xm-select > .xm-body .xm-cascader-box::before { content: " "; position: abs=
+olute; width: 0px; height: 0px; border-width: 6px; border-style: solid; bor=
+der-color: transparent rgb(230, 230, 230) transparent transparent; border-i=
+mage: initial; top: 10px; left: -12px; }
+
+xm-select > .xm-body .xm-cascader-box::after { content: " "; position: abso=
+lute; width: 0px; height: 0px; border-width: 6px; border-style: solid; bord=
+er-color: transparent rgb(255, 255, 255) transparent transparent; border-im=
+age: initial; top: 10px; left: -11px; }
+
+xm-select > .xm-body .xm-cascader-scroll { height: 100%; overflow: hidden a=
+uto; }
+
+xm-select > .xm-body.cascader { width: unset; min-width: unset; }
+
+xm-select > .xm-body.cascader .xm-option-content { padding-left: 8px; }
+
+xm-select > .xm-body.cascader .disabled .xm-right-arrow { color: rgb(194, 1=
+94, 194) !important; }
+
+xm-select > .xm-body.cascader .hide-icon.disabled .xm-right-arrow { color: =
+rgb(153, 153, 153) !important; }
+
+xm-select .xm-input { cursor: pointer; border-radius: 2px; border-width: 1p=
+x; border-style: solid; border-color: rgb(230, 230, 230); display: block; w=
+idth: 100%; box-sizing: border-box; background-color: rgb(255, 255, 255); l=
+ine-height: 1.3; padding-left: 10px; outline: 0px; user-select: text; }
+
+xm-select .dis { display: none; }
+
+xm-select .loading { position: absolute; inset: 0px; background-color: rgba=
+(255, 255, 255, 0.6); display: flex; align-items: center; justify-content: =
+center; }
+
+xm-select .loader { border: 0.2em dotted currentcolor; border-radius: 50%; =
+animation: 1s linear 0s infinite normal none running loader; display: inlin=
+e-block; width: 1em; height: 1em; color: inherit; vertical-align: middle; p=
+ointer-events: none; }
+
+xm-select .xm-select-default { position: absolute; width: 100%; height: 100=
+%; border: none; visibility: hidden; }
+
+xm-select .xm-select-disabled { position: absolute; inset: 0px; cursor: no-=
+drop; z-index: 2; opacity: 0.3; background-color: rgb(255, 255, 255); }
+
+xm-select .item--divided { border-top: 1px solid rgb(235, 238, 245); width:=
+ calc(100% - 20px); cursor: initial; }
+
+xm-select .xm-right-arrow { position: absolute; right: 5px; top: -1px; font=
+-weight: 700; transform: scale(0.6, 1); }
+
+xm-select .xm-right-arrow::after { content: ">"; }
+
+xm-select[size=3D"large"] { min-height: 40px; line-height: 40px; }
+
+xm-select[size=3D"large"] .xm-input { height: 40px; }
+
+xm-select[size=3D"large"] .xm-label .scroll .label-content { line-height: 3=
+4px; }
+
+xm-select[size=3D"large"] .xm-label .xm-label-block { height: 30px; line-he=
+ight: 30px; }
+
+xm-select[size=3D"large"] .xm-body .xm-option .xm-option-icon { height: 20p=
+x; width: 20px; font-size: 20px; }
+
+xm-select[size=3D"large"] .xm-paging > span { height: 34px; line-height: 34=
+px; }
+
+xm-select[size=3D"large"] .xm-tree .left-line { height: 100%; bottom: 20px;=
+ }
+
+xm-select[size=3D"large"] .xm-tree .left-line-group { height: calc(100% - 4=
+0px); }
+
+xm-select[size=3D"large"] .xm-tree .xm-tree-icon.xm-hidden + .top-line { to=
+p: 19px; }
+
+xm-select[size=3D"large"] .item--divided { margin: 10px; }
+
+xm-select { min-height: 36px; line-height: 36px; }
+
+xm-select .xm-input { height: 36px; }
+
+xm-select .xm-label .scroll .label-content { line-height: 30px; }
+
+xm-select .xm-label .xm-label-block { height: 26px; line-height: 26px; }
+
+xm-select .xm-body .xm-option .xm-option-icon { height: 18px; width: 18px; =
+font-size: 18px; }
+
+xm-select .xm-paging > span { height: 30px; line-height: 30px; }
+
+xm-select .xm-tree .left-line { height: 100%; bottom: 18px; }
+
+xm-select .xm-tree .left-line-group { height: calc(100% - 36px); }
+
+xm-select .xm-tree .xm-tree-icon.xm-hidden + .top-line { top: 17px; }
+
+xm-select .item--divided { margin: 9px; }
+
+xm-select[size=3D"small"] { min-height: 32px; line-height: 32px; }
+
+xm-select[size=3D"small"] .xm-input { height: 32px; }
+
+xm-select[size=3D"small"] .xm-label .scroll .label-content { line-height: 2=
+6px; }
+
+xm-select[size=3D"small"] .xm-label .xm-label-block { height: 22px; line-he=
+ight: 22px; }
+
+xm-select[size=3D"small"] .xm-body .xm-option .xm-option-icon { height: 16p=
+x; width: 16px; font-size: 16px; }
+
+xm-select[size=3D"small"] .xm-paging > span { height: 26px; line-height: 26=
+px; }
+
+xm-select[size=3D"small"] .xm-tree .left-line { height: 100%; bottom: 16px;=
+ }
+
+xm-select[size=3D"small"] .xm-tree .left-line-group { height: calc(100% - 3=
+2px); }
+
+xm-select[size=3D"small"] .xm-tree .xm-tree-icon.xm-hidden + .top-line { to=
+p: 15px; }
+
+xm-select[size=3D"small"] .item--divided { margin: 8px; }
+
+xm-select[size=3D"mini"] { min-height: 28px; line-height: 28px; }
+
+xm-select[size=3D"mini"] .xm-input { height: 28px; }
+
+xm-select[size=3D"mini"] .xm-label .scroll .label-content { line-height: 22=
+px; }
+
+xm-select[size=3D"mini"] .xm-label .xm-label-block { height: 18px; line-hei=
+ght: 18px; }
+
+xm-select[size=3D"mini"] .xm-body .xm-option .xm-option-icon { height: 14px=
+; width: 14px; font-size: 14px; }
+
+xm-select[size=3D"mini"] .xm-paging > span { height: 22px; line-height: 22p=
+x; }
+
+xm-select[size=3D"mini"] .xm-tree .left-line { height: 100%; bottom: 14px; =
+}
+
+xm-select[size=3D"mini"] .xm-tree .left-line-group { height: calc(100% - 28=
+px); }
+
+xm-select[size=3D"mini"] .xm-tree .xm-tree-icon.xm-hidden + .top-line { top=
+: 13px; }
+
+xm-select[size=3D"mini"] .item--divided { margin: 7px; }
+
+.layui-form-pane xm-select { margin: -1px -1px -1px 0px; }
+------MultipartBoundary--05GFEk401LuvpJupVn9TqPANaqRvuJCmGyqZG4InH7----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-948c834a-9418-4902-a313-cba5dcd3eebb@mhtml.blink
+
+@charset "utf-8";
+
+@font-face { font-family: xm-iconfont; src: url("data:application/x-font-wo=
+ff2;charset=3Dutf-8;base64,d09GMgABAAAAAAksAAsAAAAAEYAAAAjeAAEAAAAAAAAAAAAA=
+AAAAAAAAAAAAAAAAHEIGVgCEUgqTXI8lATYCJAM0CxwABCAFhG0HgTwbZQ4jEbaCkVIj+4sD3sS=
+6BFAp9ka91ulVG4leTC/+h+3V+zyRYCTyREKkcZ+D5/u137lPdveLGJBMunoiNPOQPBMq0/FQtE=
+KIkMRDZng69d+hOiQumAr7bJdBOEzMTU77s78mhbI58aCg7ebCs4LBTgCk+cD/4ZqWUHebipp7a=
+l3tyKOjwCV/hVyw9PdzaktxI7IMQs26/1N8gV4DI0bVut3UhCaflGGgwM3oTXg1IfRMbCsmrEnr=
+iJVeYM2eXHII4KdMMzL4OoACHgZBCTasITcReDUBE8kWPLMTCGoQaDV+eKpUPQI49r8vP6BTPID=
+CaiBSml3oOQX0voNPebv/u2P0AUfP1w0s5EADzYBZsNdByylo2eVq/NtRdgFpovQR5x2CIwmIZe=
+ik6/u0T/m/A7RJP00sCmmyksj/kwc+LC5BFBqDEMDDjwPiANDB9MpJTXwHmsO3YyBwWDA4OFwwJ=
+LRcRgAOBUYMDg0mHRwGTAYozsV0AgWYruDwwExDHfzwKWf4OurQ9jzQDtoF+wpistfBfluQ5bQi=
+iJa4ZQoKhShLiMayBbyg05AIkYBoIBJEEApQy/FwYv4HchADIUBXl61dW6mpwIgyp7p8PrHddie=
+SjhY9oqTxyPB/FGNYDklpfYh8VtaoqSgb0bKoGB17CuVUp9Ll2nS2UpNGMSw9hyirA7C6+QLyBy=
+IQS0sSSmxvArC5odZmYZMxZSiBR5OkQl0uiufxMH5eL8t3u0d4XKyuq6EMdcpNe2+oXA8p9yPa+=
+4T1PM7+A54tc7tpl2vcAHAftnhZj2chy1CyaCRFsyMqQ5nkNnskEt2yxxZinPsOZjFm4+XWvKqL=
+kfCGS1k4MNP82isxSMf7ZsGYvQVCNAeSSVtzWCxRdXGxyZlA2CvCEevuO7y9M2z2NWH8icydzq/=
+qAJSp1lGvDWFp6Nw3xChJowPD+76nU+upQk6Kw9jI0Rgym9Ct8VlxMI3CSIaDCZja5tDYt0/EYr=
+a4tn0Kp3v8Rdezk8svcy1mKhoSvNcZz3LKlUe777Gmval0s7bzAc0k13LGk896V9DuvNn34N0eb=
+KgItkQgOomuJtgQPChNI4cwa7CEWCvfk5QjJFlem6i3SfVShWi5LTFRG+JwdCNpSqbpRFwrtb1T=
+bcRkJi/AbJJQOmfCdnswLNGVM7qqSRO1zO0Q0j5Vr3cYQ07HB0MX6KoIZhx+D9Djs2C5bXtVwvb=
+gJHtSCIL7hjFJme4sZDdS5IlJdKUO1Qt8opn0trBafz3AX933kmCRgyMEWGZjMAkRKhwmIHJGR4=
+ruwFCdWKYzrap2R/mvd2UKajzRAZu88pGAD90Y+02kTFCKrBSXwGGJ3wRcPCdIppTxSmHOfESRw=
+Ili0S5J/8AYDCxTGh4XZua4xvfvGx320rDK2qA8g5FlS7pWNLx71+BwgA/KZ5I0aeKmNeCNoNPl=
+8qNHu8uHHzqaKc86fHi4vPuRI4ny+I/vjxw+clh4HXVCFvVnVFx07EHZwVhSRliTTMWSEi0h6Yu=
+S6DxCRmiin0B3L4ry6cvR0ijYexFdBL3wGQM0YOrUAZCBkLOBBtQ+xdk7omfgUv+u++admyUeXd=
+uyxLM+r/+49rPfhgEZor6GymToNYksNsZyC7ntwAH0928UpgMpxpF0ydNlsMMBw7QsxTCmu0Hf3=
+F+/+vb99Yumhb+e9R0LBNm+4O+hu7lQ5bGjI9j5G88qQ5SLFyuEC7cwd25xoYo2j4eA4bhpM7TZ=
+hPtmc+uhVEVSMYXLWh0bfjI8dvUpvDUocPZmU4kwwOfc83wB5wPehrpD3waApbwW+fgRrZXcxw+=
+mB/3woZT+8JFMYwRMIy2k/18qhqcKpjYeYSnIACaUoRDu0e3kQFh98R5fiI8oJqwwGZSJDSbehL=
+zZs7zIeWTQ4UGOIs2c4j2/Q/tn7n7j9juO33On6WhURCT/wO6Y3QdmWFY0Ef6JUeGRggO7ZbtaZ=
+lh5RYKWXbLPBLc3l/5h4A0mu3ZXTZ+u6t6VHMAzZhxak50T+24NnRuaOmehRkXlqVR5lIpuwezU=
+UDUdCuJysv8Z/0/8uNE1s7jIJIubFWnI/x7g4nAZx79yYpFoAOU3a9iwT1O/GxUxPY0ljVPv9Eu=
+kI3qNrl/So2YfzasqHCroNjS0+w0tlPlsYfC6v/01ixquizJH1Kd/VK+OS3iS3rTJWmqsMPdU3B=
+3oFyC9RSumWE/0gG36IjTysfH51IJ/5oOgNYu6p4yb5Fdufhr/Kjtu0oSyYP/WJQrz35aNFnMht=
+Fcwb55NlNnH8Wdu1b+XZA9zqlZrhdPo/V3uBhiUlQ66h0LhbAmFYIncdFOpVMh6Fl7peqy5Z2Zd=
+QBITO2x1Asj1dRFjIBMC3hbuUh8Ooc4W03EjAdo8UL/t0oUfyU8630bmMcw/vqDNAsC9BQD4OqC=
+gH+ljy0UhJB8AAJA+8EmArxk5gnRLik90AElf8rBm+IMvBTWnucb3+0o0ARk+r0ZBv8sU01nnSm=
+P45/H8Dp8C8X+iE9e+ZvXymK/sQJ5/DuqhYKebPnKmPqLYuDcIMWS2/Rjxp2s8Do821LVn6A/xM=
+K1RKvBLK5gyDsZ5uQ6bYusmx2yqLFe4lECHDPcFhojmckuAbnCI6Cn308RI6AAJdtCICQLQyBHK=
+hSgX5YowN6BBPIEB8VxuSfNncpAuutzPnCSiDHDEo+DsKQBPoJi4MpRktepIs2zjO5h84IEMM3f=
+fECKSZU1ZHxfewEI4h494MuuUNNOBjuw18QKHAzEXaAcylS3m3baq9MpnKenYmfEUgCdbXTHEtT=
+VKsvruNGv9/DuYfOAhcuKu9TeEiA9nNJTUDOUbbVkn3sv2eDJrEnVrpvcHOjJeqRsOcpYYLuxoB=
+zKVtCOm3ZaKbtJcurw+e/zN6c7Pd6r4gqUo0WLEiiOueOITvwQkKCEJM9nO3F60y5HkqLhdqUyX=
+ZtK3lqwReQ+G40O92UhOt0x/KmKM+u7LTPMzoEBOCYtiUPfSjODiuFXjSDm2idzAoc4Tj9bs2eJ=
+YDOU7HQA=3D") format("woff2"), url("//at.alicdn.com/t/font_792691_ptvyboo0b=
+no.woff?t=3D1574048839056") format("woff"), url("//at.alicdn.com/t/font_792=
+691_ptvyboo0bno.ttf?t=3D1574048839056") format("truetype"); }
+
+.xm-iconfont { font-size: 16px; font-style: normal; -webkit-font-smoothing:=
+ antialiased; font-family: xm-iconfont !important; }
+
+.xm-icon-quanxuan::before { content: "=EE=98=AC"; }
+
+.xm-icon-caidan::before { content: "=EE=98=90"; }
+
+.xm-icon-fanxuan::before { content: "=EE=A0=B7"; }
+
+.xm-icon-pifu::before { content: "=EE=99=A8"; }
+
+.xm-icon-qingkong::before { content: "=EE=98=BE"; }
+
+.xm-icon-sousuo::before { content: "=EE=98=80"; }
+
+.xm-icon-danx::before { content: "=EE=98=AB"; }
+
+.xm-icon-duox::before { content: "=EE=98=93"; }
+
+.xm-icon-close::before { content: "=EE=98=81"; }
+
+.xm-icon-expand::before { content: "=EE=99=81"; }
+
+.xm-icon-banxuan::before { content: "=EE=98=8D"; }
+------MultipartBoundary--05GFEk401LuvpJupVn9TqPANaqRvuJCmGyqZG4InH7------
